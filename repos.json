@@ -411,8 +411,8 @@
     "branches": {"main": "main"},
     "support": [
       ["prerelease", "noSupport"],
-      [">=2.1.4", "experimental"],
-      ["*", "experimental"]
+      [">=3.0.0", "fullSupport"],
+      ["*", "obsolete"]
     ]
   },
   "EHPTexamples": {
@@ -421,8 +421,8 @@
     "branches": {"main": "main"},
     "support": [
       ["prerelease", "noSupport"],
-      [">=2.1.4", "experimental"],
-      ["*", "experimental"]
+      [">=3.0.0", "fullSupport"],
+      ["*", "obsolete"]
     ]
   },
   "ElectricalEnergyStorage": {
