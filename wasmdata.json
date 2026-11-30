@@ -1900,7 +1900,7 @@
     "CRML": {
       "main": {
         "recipe": "471b655901f2a5ac",
-        "source": "bb6d606c603a070fa91ea73997ed73eba924d972"
+        "source": "96291b7621cb3245c00cf2013da87aa71da4d6d3"
       },
       "web-1.0.0": {
         "recipe": "471b655901f2a5ac",
@@ -1910,7 +1910,7 @@
     "CRML_test": {
       "main": {
         "recipe": "471b655901f2a5ac",
-        "source": "bb6d606c603a070fa91ea73997ed73eba924d972"
+        "source": "96291b7621cb3245c00cf2013da87aa71da4d6d3"
       },
       "web-1.0.0": {
         "recipe": "471b655901f2a5ac",
@@ -1920,7 +1920,7 @@
     "CRMLtoModelica": {
       "main": {
         "recipe": "471b655901f2a5ac",
-        "source": "bb6d606c603a070fa91ea73997ed73eba924d972"
+        "source": "96291b7621cb3245c00cf2013da87aa71da4d6d3"
       },
       "web-1.0.0": {
         "recipe": "471b655901f2a5ac",
@@ -3643,11 +3643,11 @@
         "generation": 1,
         "recipe": "471b655901f2a5ac",
         "sha256": "648854ed836474e6225f8ab5075bf0937e8da557f90f091969d4d1d14e9493a8",
-        "source": "25280c7929ca77f3977f326d458b6cf16b342f7b",
+        "source": "7d578c0f5296cbea426f033d03a5d1993cdfc100",
         "systemLibraries": [
           "libc"
         ],
-        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/IBPSA-wasm32-wasip1-fcbc331c12b93854.zip"
+        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/IBPSA-wasm32-wasip1-0ac5545097f41778.zip"
       }
     },
     "IDADistricts": {

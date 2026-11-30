@@ -2767,7 +2767,7 @@
             "version": "main"
           }
         },
-        "sha": "bb6d606c603a070fa91ea73997ed73eba924d972"
+        "sha": "96291b7621cb3245c00cf2013da87aa71da4d6d3"
       },
       "web-1.0.0": {
         "libs": {
@@ -6473,7 +6473,7 @@
             "version": "4.0.0-master"
           }
         },
-        "sha": "25280c7929ca77f3977f326d458b6cf16b342f7b"
+        "sha": "7d578c0f5296cbea426f033d03a5d1993cdfc100"
       },
       "v3.0.0": {
         "libs": {
