@@ -4186,6 +4186,18 @@
         },
         "sha": "4048301e228ec2c25164d610673908de9b9f1a76"
       },
+      "nightly-3489_msl_4.1.0_new": {
+        "libs": {
+          "Dynawo": {
+            "path": "dynawo/sources/Models/Modelica/Dynawo",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "2.0.0-nightly-3489_msl_4.1.0_new"
+          }
+        },
+        "sha": "05cfdc5d6f9bab790c9cbc5930c227d128985d9f"
+      },
       "nightly-release": {
         "libs": {
           "Dynawo": {
