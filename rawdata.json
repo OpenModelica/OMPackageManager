@@ -4138,6 +4138,18 @@
         },
         "sha": "63c35ee30463572b1295e74630be5b98129fc0b6"
       },
+      "BUILD_DYNASWING_4": {
+        "libs": {
+          "Dynawo": {
+            "path": "dynawo/sources/Models/Modelica/Dynawo",
+            "uses": {
+              "Modelica": "3.2.3"
+            },
+            "version": "2.0.0-BUILD_DYNASWING_4"
+          }
+        },
+        "sha": "63c35ee30463572b1295e74630be5b98129fc0b6"
+      },
       "master": {
         "libs": {
           "Dynawo": {
@@ -4148,7 +4160,7 @@
             "version": "2.0.0-master"
           }
         },
-        "sha": "2b3bc4538a1f1a3d027b40bfce4872340805d504"
+        "sha": "e7774b5eb0af87b19500b962910c8bbee0034a76"
       },
       "nightly": {
         "libs": {
@@ -4185,6 +4197,18 @@
           }
         },
         "sha": "acbe65a4c7b279914fedb911102416664f2227b7"
+      },
+      "openmodelica-1.13.2": {
+        "libs": {
+          "Dynawo": {
+            "path": "dynawo/sources/Models/Modelica/Dynawo",
+            "uses": {
+              "Modelica": "3.2.3"
+            },
+            "version": "1.8.1-openmodelica-1.13.2"
+          }
+        },
+        "sha": "a7fb843914ca9ddaed6101f2652e58e39ce3b5a7"
       },
       "openmodelica-1.24.5": {
         "libs": {
@@ -4412,7 +4436,7 @@
             "version": "2.0.0-Master"
           }
         },
-        "sha": "2b3bc4538a1f1a3d027b40bfce4872340805d504"
+        "sha": "e7774b5eb0af87b19500b962910c8bbee0034a76"
       }
     }
   },
