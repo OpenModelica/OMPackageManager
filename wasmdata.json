@@ -354,8 +354,8 @@
         ],
         "generation": 1,
         "recipe": "471b655901f2a5ac",
-        "sha256": "95377dc6dfc9547a4c3a436f16e1571f167c709338d100b961692f1fc2c43cdf",
-        "source": "e5df9a8da27833ee391c2f7a0adbcd80278f47d2",
+        "sha256": "67877607a229d3e59ec1e1871b36993bee87e0cded5ae04f50edb0b67d17f992",
+        "source": "b048417fc61f315de2c348c6c10da206644f3bf5",
         "systemLibraries": [
           "libc"
         ],
@@ -9979,6 +9979,14 @@
       "0.3.4-main": {
         "recipe": "471b655901f2a5ac",
         "source": "92541b6f6aa76fd510983a25afd3082377b4028f"
+      },
+      "0.4.0": {
+        "recipe": "471b655901f2a5ac",
+        "source": "c326a87fe1a3f01447ecd2d9d33394746554b0d4"
+      },
+      "0.4.0-main": {
+        "recipe": "471b655901f2a5ac",
+        "source": "c326a87fe1a3f01447ecd2d9d33394746554b0d4"
       }
     },
     "UserInteraction": {

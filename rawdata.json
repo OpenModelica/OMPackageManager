@@ -228,7 +228,7 @@
             "version": "3.0.1-main"
           }
         },
-        "sha": "e5df9a8da27833ee391c2f7a0adbcd80278f47d2"
+        "sha": "b048417fc61f315de2c348c6c10da206644f3bf5"
       },
       "v0.2.0": {
         "libs": {
@@ -15372,17 +15372,29 @@
         },
         "sha": "92541b6f6aa76fd510983a25afd3082377b4028f"
       },
+      "0.4.0": {
+        "libs": {
+          "URDFModelica": {
+            "path": "URDFModelica",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "0.4.0"
+          }
+        },
+        "sha": "c326a87fe1a3f01447ecd2d9d33394746554b0d4"
+      },
       "main": {
         "libs": {
           "URDFModelica": {
             "path": "URDFModelica",
             "uses": {
-              "Modelica": "4.0.0"
+              "Modelica": "4.1.0"
             },
-            "version": "0.3.4-main"
+            "version": "0.4.0-main"
           }
         },
-        "sha": "92541b6f6aa76fd510983a25afd3082377b4028f"
+        "sha": "c326a87fe1a3f01447ecd2d9d33394746554b0d4"
       }
     }
   },
