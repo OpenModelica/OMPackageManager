@@ -11373,10 +11373,10 @@
             "uses": {
               "Modelica": "4.0.0"
             },
-            "version": "26.11.0-main"
+            "version": "26.11.1-main"
           }
         },
-        "sha": "dd5e08abbf9728d9a3ff2555e50b0ca2c649e86f"
+        "sha": "2da3fd4e776f7653aa3502ab5f90602e9f5193f5"
       },
       "v25.04-beta.1": {
         "libs": {
@@ -11579,6 +11579,21 @@
           }
         },
         "sha": "4f678bfe9ee9571fc7a48e39316609b25282a202"
+      },
+      "v26.11.1": {
+        "libs": {
+          "Pharmacolibrary": {
+            "convertFromVersion": [
+              "25.9.0"
+            ],
+            "path": "Pharmacolibrary",
+            "uses": {
+              "Modelica": "4.0.0"
+            },
+            "version": "26.11.1"
+          }
+        },
+        "sha": "2da3fd4e776f7653aa3502ab5f90602e9f5193f5"
       }
     }
   },
