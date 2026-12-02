@@ -354,12 +354,12 @@
         ],
         "generation": 1,
         "recipe": "471b655901f2a5ac",
-        "sha256": "67877607a229d3e59ec1e1871b36993bee87e0cded5ae04f50edb0b67d17f992",
-        "source": "b048417fc61f315de2c348c6c10da206644f3bf5",
+        "sha256": "87148f1f56898b106ce611782f6831b7b5084a64a600642c5baae5b0cb4c39cd",
+        "source": "166feb1cd408aa7a3da18324006effd697ea2f1a",
         "systemLibraries": [
           "libc"
         ],
-        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/AixLib-wasm32-wasip1-4a86c77f2ca6a5be.zip"
+        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/AixLib-wasm32-wasip1-7a5fa5c71ebfa2d2.zip"
       }
     },
     "AlgebraTestSuite": {
@@ -8421,7 +8421,7 @@
       },
       "3.2.0-dev": {
         "recipe": "471b655901f2a5ac",
-        "source": "a8c84de9f3d3721b4cdca3c40bbedc2b040b185c"
+        "source": "4ac7aa2940b135a2e00b0502f73bf4d36deb4e9f"
       }
     },
     "OpenIWPI": {
