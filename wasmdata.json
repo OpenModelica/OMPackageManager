@@ -2547,7 +2547,7 @@
         "generation": 1,
         "recipe": "471b655901f2a5ac",
         "sha256": "abfbc4c7a83c7af72886aaa5d6f45e8ba409aa42ebc1baaf61a508a7514eb350",
-        "source": "0acef7f3b40c6f0ed6f529c2ec8df2f9dc38f52a",
+        "source": "bedfdbfc941bb013ba9a5088a134f9ceeb264217",
         "systemLibraries": [
           "libc"
         ],
@@ -2557,7 +2557,7 @@
         "generation": 1,
         "recipe": "471b655901f2a5ac",
         "sha256": "abfbc4c7a83c7af72886aaa5d6f45e8ba409aa42ebc1baaf61a508a7514eb350",
-        "source": "0acef7f3b40c6f0ed6f529c2ec8df2f9dc38f52a",
+        "source": "bedfdbfc941bb013ba9a5088a134f9ceeb264217",
         "systemLibraries": [
           "libc"
         ],
@@ -3781,12 +3781,12 @@
         ],
         "generation": 1,
         "recipe": "471b655901f2a5ac",
-        "sha256": "2d293294d3bf0f64a3c256df2da988a3a4449cb7e5369c1a9fb62adfa13df047",
-        "source": "55e03f2f75a93ee442af8d6e59fa164a3d997f57",
+        "sha256": "886b826007f8ba600e1badc81e31e19ac11470e0da5a33a5322bad836991c3aa",
+        "source": "64f75005aa537fe0a221ea6d8c9e700dc79d1fb2",
         "systemLibraries": [
           "libc"
         ],
-        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/IDEAS-wasm32-wasip1-101a4507c442152c.zip"
+        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/IDEAS-wasm32-wasip1-c48c47e0573f4999.zip"
       }
     },
     "Icons": {
