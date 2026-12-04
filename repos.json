@@ -668,7 +668,7 @@
   "FosterCauer": {
     "names": ["FosterCauer"],
     "github": "AHaumer/FosterCauer",
-    "branches": {"master": "master"},
+    "branches": {"main": "main"},
     "support": [
       ["prerelease", "noSupport"],
       ["*", "experimental"]
