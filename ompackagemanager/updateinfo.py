@@ -48,7 +48,7 @@ def allbranches(gitrepo: pygit2.Repository) -> list[Branch]:
 
 GIT_ATTEMPTS = 3
 GIT_RETRY_DELAY = 30  # seconds, doubled after each failed attempt
-unfetchedRepos = []  # the (url, error) of each repository whose cached clone was used instead
+unfetchedRepos = []  # the (url, error) of each repository whose cached clone or stored libraries were used instead
 failedLoads = []  # the (path, tagName, error) of each library file omc did not load
 PROBLEMS_FILE = "updateinfo-problems.txt"
 
@@ -341,6 +341,24 @@ def prune_removed_repos(serverdata: dict, repos: dict) -> list:
     return removed
 
 
+def collect_or_keep_stored(entry: dict, key: str, repopath: str, github_api: Github,
+                           serverdata: dict) -> tuple[list[Branch], list[Tag], str, dict[str, str]] | None:
+    """collect_branches_tags, or None when the git server of `key` cannot be reached and there is no cached clone,
+    but rawdata.json has its libraries: they then stay as of the previous run.
+
+    A server that does not answer, or blocks the runner (gitlab.liu.se answers GitHub Actions with a browser
+    check page), must not stop the update of all other libraries."""
+
+    try:
+        return collect_branches_tags(entry, key, repopath, github_api)
+    except pygit2.GitError as e:
+        if "git" not in entry or not serverdata.get(key, {}).get("refs"):
+            raise
+        print("WARNING: %s; keeping the libraries of %s from rawdata.json" % (e, key))
+        unfetchedRepos.append((entry["git"], str(e)))
+        return None
+
+
 def main():
     """Generate up-to-date `rawdata.json` from `repos.json`.
 
@@ -384,7 +402,10 @@ def main():
                 shutil.rmtree(d)
 
         if "github" in entry or "git" in entry or "zipfiles" in entry:
-            branches, tags, giturl, zipurls = collect_branches_tags(entry, key, repopath, github_api)
+            collected = collect_or_keep_stored(entry, key, repopath, github_api, serverdata)
+            if collected is None:
+                continue
+            branches, tags, giturl, zipurls = collected
 
             if key not in serverdata:
                 serverdata[key] = {}
@@ -567,7 +588,7 @@ def main():
 
     problems = brokenRefs
     problems += ["%s in %s did not load: %s" % (path, tagName, error) for (path, tagName, error) in failedLoads]
-    problems += ["%s could not be fetched, using the cached clone: %s" % (url, error)
+    problems += ["%s could not be fetched, its libraries are as of the previous run: %s" % (url, error)
                  for (url, error) in unfetchedRepos]
     problems += [warning.strip() for warning in duplicateWarnings]
     common.write_problems(PROBLEMS_FILE, "updateinfo skipped these libraries:", problems)

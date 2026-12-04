@@ -110,5 +110,40 @@ class TestGitRetry(unittest.TestCase):
         self.assertEqual(len(calls), 2)
 
 
+class TestCloneFails(unittest.TestCase):
+    """A git server that refuses the clone (gitlab.liu.se answering GitHub Actions with a browser check page)
+    must not stop the index update when rawdata.json already has the libraries"""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.entry = {"names": ["Lib"], "git": "https://git.example.com/lib.git"}
+        self.repopath = os.path.join(self.tmp.name, "cache", "Lib")
+        unfetched = mock.patch.object(updateinfo, "unfetchedRepos", [])
+        unfetched.start()
+        self.addCleanup(unfetched.stop)
+        sleep = mock.patch.object(updateinfo.time, "sleep")
+        sleep.start()
+        self.addCleanup(sleep.stop)
+        clone = mock.patch.object(pygit2, "clone_repository",
+                                  side_effect=pygit2.GitError("invalid content-type: 'text/html; charset=utf-8'"))
+        clone.start()
+        self.addCleanup(clone.stop)
+
+    def test_keeps_stored_libraries(self):
+        serverdata = {"Lib": {"refs": {"1.0.0": {"sha": "abc", "libs": {}}}}}
+        collected = updateinfo.collect_or_keep_stored(self.entry, "Lib", self.repopath, None, serverdata)
+        self.assertIsNone(collected)
+        self.assertEqual(serverdata, {"Lib": {"refs": {"1.0.0": {"sha": "abc", "libs": {}}}}})
+        self.assertEqual([url for url, error in updateinfo.unfetchedRepos], [self.entry["git"]])
+        self.assertIn("text/html", updateinfo.unfetchedRepos[0][1])
+
+    def test_new_library_still_fails(self):
+        with self.assertRaises(pygit2.GitError) as raised:
+            updateinfo.collect_or_keep_stored(self.entry, "Lib", self.repopath, None, {})
+        self.assertIn(self.entry["git"], str(raised.exception))
+        self.assertEqual(updateinfo.unfetchedRepos, [])
+
+
 if __name__ == "__main__":
     unittest.main()
