@@ -2753,21 +2753,21 @@
               "Complex": "4.0.0",
               "Modelica": "4.0.0"
             },
-            "version": "main"
+            "version": "1.0.0-main"
           },
           "CRML_test": {
             "path": "libraries/modelica/CRML_test",
             "uses": {
               "Modelica": "4.0.0"
             },
-            "version": "main"
+            "version": "1.0.0-main"
           },
           "CRMLtoModelica": {
             "path": "libraries/modelica/CRMLtoModelica.mo",
             "version": "main"
           }
         },
-        "sha": "96291b7621cb3245c00cf2013da87aa71da4d6d3"
+        "sha": "251eeeebbc783b6e8991649efa9690fe8abd4df0"
       },
       "web-1.0.0": {
         "libs": {
@@ -4160,7 +4160,7 @@
             "version": "2.0.0-master"
           }
         },
-        "sha": "a108f9cf64d3f688164a5f5be0b14c5ddbe921ce"
+        "sha": "3c14dacd9ed4cba790864c325236fc4aca78c75f"
       },
       "nightly": {
         "libs": {
@@ -4448,7 +4448,7 @@
             "version": "2.0.0-Master"
           }
         },
-        "sha": "a108f9cf64d3f688164a5f5be0b14c5ddbe921ce"
+        "sha": "3c14dacd9ed4cba790864c325236fc4aca78c75f"
       }
     }
   },

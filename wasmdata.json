@@ -1898,6 +1898,10 @@
       }
     },
     "CRML": {
+      "1.0.0-main": {
+        "recipe": "471b655901f2a5ac",
+        "source": "251eeeebbc783b6e8991649efa9690fe8abd4df0"
+      },
       "main": {
         "recipe": "471b655901f2a5ac",
         "source": "96291b7621cb3245c00cf2013da87aa71da4d6d3"
@@ -1908,6 +1912,10 @@
       }
     },
     "CRML_test": {
+      "1.0.0-main": {
+        "recipe": "471b655901f2a5ac",
+        "source": "251eeeebbc783b6e8991649efa9690fe8abd4df0"
+      },
       "main": {
         "recipe": "471b655901f2a5ac",
         "source": "96291b7621cb3245c00cf2013da87aa71da4d6d3"
@@ -1920,7 +1928,7 @@
     "CRMLtoModelica": {
       "main": {
         "recipe": "471b655901f2a5ac",
-        "source": "96291b7621cb3245c00cf2013da87aa71da4d6d3"
+        "source": "251eeeebbc783b6e8991649efa9690fe8abd4df0"
       },
       "web-1.0.0": {
         "recipe": "471b655901f2a5ac",
@@ -2547,7 +2555,7 @@
         "generation": 1,
         "recipe": "471b655901f2a5ac",
         "sha256": "abfbc4c7a83c7af72886aaa5d6f45e8ba409aa42ebc1baaf61a508a7514eb350",
-        "source": "a108f9cf64d3f688164a5f5be0b14c5ddbe921ce",
+        "source": "3c14dacd9ed4cba790864c325236fc4aca78c75f",
         "systemLibraries": [
           "libc"
         ],
@@ -2557,7 +2565,7 @@
         "generation": 1,
         "recipe": "471b655901f2a5ac",
         "sha256": "abfbc4c7a83c7af72886aaa5d6f45e8ba409aa42ebc1baaf61a508a7514eb350",
-        "source": "a108f9cf64d3f688164a5f5be0b14c5ddbe921ce",
+        "source": "3c14dacd9ed4cba790864c325236fc4aca78c75f",
         "systemLibraries": [
           "libc"
         ],
