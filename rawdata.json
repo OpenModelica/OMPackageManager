@@ -4234,6 +4234,18 @@
         },
         "sha": "f1d2a3dbbbe9adc0391b1f0049bb322a3e7a5d0e"
       },
+      "openmodelica-1.24.5-p2": {
+        "libs": {
+          "Dynawo": {
+            "path": "dynawo/sources/Models/Modelica/Dynawo",
+            "uses": {
+              "Modelica": "3.2.3"
+            },
+            "version": "2.0.0-openmodelica-1.24.5-p2"
+          }
+        },
+        "sha": "24d14f5db1b67855cb8e450716755052cfb59c62"
+      },
       "v0.1.0": {
         "libs": {
           "Dynawo": {
@@ -15068,7 +15080,7 @@
             "version": "1.4.1-main"
           }
         },
-        "sha": "83570e7a9ceefeb5fd2e23e26c6f1f1ca923ca1a"
+        "sha": "3841ba7199e1c7fec97d3c3978628996e32eb690"
       },
       "v0.1-beta": {
         "libs": {

@@ -2610,6 +2610,16 @@
           "libc"
         ],
         "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/Dynawo-wasm32-wasip1-0b63a026e875e29d.zip"
+      },
+      "2.0.0-openmodelica-1.24.5-p2": {
+        "generation": 1,
+        "recipe": "471b655901f2a5ac",
+        "sha256": "abfbc4c7a83c7af72886aaa5d6f45e8ba409aa42ebc1baaf61a508a7514eb350",
+        "source": "24d14f5db1b67855cb8e450716755052cfb59c62",
+        "systemLibraries": [
+          "libc"
+        ],
+        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/Dynawo-wasm32-wasip1-0b63a026e875e29d.zip"
       }
     },
     "EHPTexamples": {
@@ -9979,7 +9989,7 @@
       },
       "1.4.1-main": {
         "recipe": "471b655901f2a5ac",
-        "source": "83570e7a9ceefeb5fd2e23e26c6f1f1ca923ca1a"
+        "source": "3841ba7199e1c7fec97d3c3978628996e32eb690"
       }
     },
     "TransiEnt": {
