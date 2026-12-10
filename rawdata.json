@@ -4155,12 +4155,12 @@
           "Dynawo": {
             "path": "dynawo/sources/Models/Modelica/Dynawo",
             "uses": {
-              "Modelica": "3.2.3"
+              "Modelica": "4.1.0"
             },
             "version": "2.0.0-master"
           }
         },
-        "sha": "41c03e42ab4082cda521c23310f60cef87db6d69"
+        "sha": "3e413945bb0d65921ab5ec751274341e6986f5ea"
       },
       "nightly": {
         "libs": {
@@ -4467,12 +4467,12 @@
           "Dynawo": {
             "path": "dynawo/sources/Models/Modelica/Dynawo",
             "uses": {
-              "Modelica": "3.2.3"
+              "Modelica": "4.1.0"
             },
             "version": "2.0.0-Master"
           }
         },
-        "sha": "41c03e42ab4082cda521c23310f60cef87db6d69"
+        "sha": "3e413945bb0d65921ab5ec751274341e6986f5ea"
       }
     }
   },
