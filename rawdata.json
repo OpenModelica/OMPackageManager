@@ -2767,7 +2767,7 @@
             "version": "main"
           }
         },
-        "sha": "b8e73567147601eb45bccbe2cbeb473825ab920d"
+        "sha": "000757f9b0c00c3fd3ac400e4f68acd326ac6158"
       },
       "web-1.0.0": {
         "libs": {
@@ -4197,6 +4197,18 @@
           }
         },
         "sha": "018b2d608584fae3fbb1b750bab9961cbd3ce7f6"
+      },
+      "nightly-3874_symb_jac_new": {
+        "libs": {
+          "Dynawo": {
+            "path": "dynawo/sources/Models/Modelica/Dynawo",
+            "uses": {
+              "Modelica": "3.2.3"
+            },
+            "version": "2.0.0-nightly-3874_symb_jac_new"
+          }
+        },
+        "sha": "3e20080ceb3f1af74f2c92a5b588a0458ad8fe16"
       },
       "nightly-release": {
         "libs": {

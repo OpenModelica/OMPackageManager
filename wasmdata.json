@@ -1900,7 +1900,7 @@
     "CRML": {
       "1.0.0-main": {
         "recipe": "471b655901f2a5ac",
-        "source": "b8e73567147601eb45bccbe2cbeb473825ab920d"
+        "source": "000757f9b0c00c3fd3ac400e4f68acd326ac6158"
       },
       "main": {
         "recipe": "471b655901f2a5ac",
@@ -1914,7 +1914,7 @@
     "CRML_test": {
       "1.0.0-main": {
         "recipe": "471b655901f2a5ac",
-        "source": "b8e73567147601eb45bccbe2cbeb473825ab920d"
+        "source": "000757f9b0c00c3fd3ac400e4f68acd326ac6158"
       },
       "main": {
         "recipe": "471b655901f2a5ac",
@@ -1928,7 +1928,7 @@
     "CRMLtoModelica": {
       "main": {
         "recipe": "471b655901f2a5ac",
-        "source": "b8e73567147601eb45bccbe2cbeb473825ab920d"
+        "source": "000757f9b0c00c3fd3ac400e4f68acd326ac6158"
       },
       "web-1.0.0": {
         "recipe": "471b655901f2a5ac",
@@ -2596,6 +2596,16 @@
         "recipe": "471b655901f2a5ac",
         "sha256": "abfbc4c7a83c7af72886aaa5d6f45e8ba409aa42ebc1baaf61a508a7514eb350",
         "source": "018b2d608584fae3fbb1b750bab9961cbd3ce7f6",
+        "systemLibraries": [
+          "libc"
+        ],
+        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/Dynawo-wasm32-wasip1-0b63a026e875e29d.zip"
+      },
+      "2.0.0-nightly-3874_symb_jac_new": {
+        "generation": 1,
+        "recipe": "471b655901f2a5ac",
+        "sha256": "abfbc4c7a83c7af72886aaa5d6f45e8ba409aa42ebc1baaf61a508a7514eb350",
+        "source": "3e20080ceb3f1af74f2c92a5b588a0458ad8fe16",
         "systemLibraries": [
           "libc"
         ],
