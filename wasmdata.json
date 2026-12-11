@@ -7727,6 +7727,9 @@
           "Modelica_DeviceDrivers.EmbeddedTargets.AVR.Functions.SerialPort.MapStandardIO.destructor",
           "Modelica_DeviceDrivers.EmbeddedTargets.AVR.Functions.Timers.Timer.constructor",
           "Modelica_DeviceDrivers.EmbeddedTargets.AVR.Functions.Timers.Timer.destructor",
+          "Modelica_DeviceDrivers.EmbeddedTargets.STM32F4.Functions.Digital.ledOut",
+          "Modelica_DeviceDrivers.EmbeddedTargets.STM32F4.Functions.Digital.read",
+          "Modelica_DeviceDrivers.EmbeddedTargets.STM32F4.Functions.Digital.write",
           "Modelica_DeviceDrivers.EmbeddedTargets.STM32F4.Functions.HAL.GetTick",
           "Modelica_DeviceDrivers.EmbeddedTargets.STM32F4.Functions.HAL.Init.constructor",
           "Modelica_DeviceDrivers.EmbeddedTargets.STM32F4.Functions.HAL.Init.destructor",
@@ -7787,8 +7790,8 @@
         ],
         "generation": 1,
         "recipe": "471b655901f2a5ac",
-        "sha256": "43f0a34c90887ab65a002bd7735721f7eb06538fd94031ea83eb91d9fe5f3318",
-        "source": "058d814a5a63241f01e83f6f7a55310fbf1d636d",
+        "sha256": "ef5c1bfaf974b7e76d984fe759f03e65be53be9aff91be84fe9e5e5bebbb2f47",
+        "source": "6037fd93e75844dcfc7913e555def45c764311cf",
         "systemLibraries": [
           "libc"
         ],
