@@ -354,12 +354,12 @@
         ],
         "generation": 1,
         "recipe": "471b655901f2a5ac",
-        "sha256": "95377dc6dfc9547a4c3a436f16e1571f167c709338d100b961692f1fc2c43cdf",
-        "source": "e5df9a8da27833ee391c2f7a0adbcd80278f47d2",
+        "sha256": "6e669c5ae80f68547afcce2da0b5098b656df2a9a58710b7ab5695ba0503f79b",
+        "source": "95609deec799e01eacdc4a6ba1c8b05413be08fe",
         "systemLibraries": [
           "libc"
         ],
-        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/AixLib-wasm32-wasip1-4a86c77f2ca6a5be.zip"
+        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/AixLib-wasm32-wasip1-7a5fa5c71ebfa2d2.zip"
       }
     },
     "AlgebraTestSuite": {
@@ -1025,13 +1025,13 @@
         ],
         "generation": 1,
         "recipe": "95e5faa2565ca1b8",
-        "sha256": "140bafbde4bfeb355cbc93f309fe38dd70837b722f0ec921685da60acd0c4b37",
-        "source": "f13c82c115bbe148b37f144c7eb21390ca1520c8",
+        "sha256": "813ac073b793b969b2c8d8f4a2a64b0728a6ef6cc459c798defc668072614a8f",
+        "source": "f0f91e1e1e2b686381ca6c1bfea515e48a150743",
         "systemLibraries": [
           "cpython",
           "libc"
         ],
-        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/Buildings-wasm32-wasip1-3949d5abb61b5012.zip"
+        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/Buildings-wasm32-wasip1-d80d7c3f38fcaa6e.zip"
       },
       "12.0.0": {
         "failed": [
@@ -1171,13 +1171,13 @@
         ],
         "generation": 1,
         "recipe": "95e5faa2565ca1b8",
-        "sha256": "446ebebd128a3b3bbcf5a84fa89407bda01450ddad1442fe0ab95cda0be1812f",
-        "source": "8b64d835dbacd6e4f140a016ad7a635227dc345f",
+        "sha256": "66d75db9ddd4eaa8db5d6c43a60205aa0458e7384c21e750d963caef905fea4c",
+        "source": "8a394dc72216f9746c65ff029eac93f5de695fe0",
         "systemLibraries": [
           "cpython",
           "libc"
         ],
-        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/Buildings-wasm32-wasip1-60cd5e651a43cadf.zip"
+        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/Buildings-wasm32-wasip1-70b56decd1aa9671.zip"
       },
       "13.0.0": {
         "failed": [
@@ -1223,8 +1223,8 @@
         ],
         "generation": 1,
         "recipe": "95e5faa2565ca1b8",
-        "sha256": "5d1da0f9a25c2737eb9e818bb42d4dc1cc3d2e8e18e9c0540c5a0f60430e4454",
-        "source": "5e8282ae8930ed96008e01acc6096c08b0835edf",
+        "sha256": "82ba6081702d4be5f329ba471c28e44cec281ae6c3c09f3b5f19f5b183d53e45",
+        "source": "c6bf63199bf30821d6fc6e7cd4d83407bfda8fb3",
         "systemLibraries": [
           "libc"
         ],
@@ -1291,8 +1291,8 @@
         ],
         "generation": 1,
         "recipe": "95e5faa2565ca1b8",
-        "sha256": "67fc26c902f6f75d15168fb45ffec0e52bbbf4f7f819c5e7338f0998c1172127",
-        "source": "bdc6ba43168f05e0c0f1c524a303791ddc0515bc",
+        "sha256": "db8bcf074227daf15bcadfb6f882a9dbe6cb33264f12aab0c534311d88c096aa",
+        "source": "d5cdee89f411a18d55c226dc5716fb65b9a032e9",
         "systemLibraries": [
           "libc"
         ],
@@ -1898,6 +1898,10 @@
       }
     },
     "CRML": {
+      "1.0.0-main": {
+        "recipe": "471b655901f2a5ac",
+        "source": "c89c839eff83bcb2fe77da0ca804b0e953e81e5f"
+      },
       "main": {
         "recipe": "471b655901f2a5ac",
         "source": "96291b7621cb3245c00cf2013da87aa71da4d6d3"
@@ -1908,6 +1912,10 @@
       }
     },
     "CRML_test": {
+      "1.0.0-main": {
+        "recipe": "471b655901f2a5ac",
+        "source": "c89c839eff83bcb2fe77da0ca804b0e953e81e5f"
+      },
       "main": {
         "recipe": "471b655901f2a5ac",
         "source": "96291b7621cb3245c00cf2013da87aa71da4d6d3"
@@ -1920,7 +1928,7 @@
     "CRMLtoModelica": {
       "main": {
         "recipe": "471b655901f2a5ac",
-        "source": "96291b7621cb3245c00cf2013da87aa71da4d6d3"
+        "source": "c89c839eff83bcb2fe77da0ca804b0e953e81e5f"
       },
       "web-1.0.0": {
         "recipe": "471b655901f2a5ac",
@@ -2547,7 +2555,7 @@
         "generation": 1,
         "recipe": "471b655901f2a5ac",
         "sha256": "abfbc4c7a83c7af72886aaa5d6f45e8ba409aa42ebc1baaf61a508a7514eb350",
-        "source": "0acef7f3b40c6f0ed6f529c2ec8df2f9dc38f52a",
+        "source": "3e413945bb0d65921ab5ec751274341e6986f5ea",
         "systemLibraries": [
           "libc"
         ],
@@ -2557,7 +2565,7 @@
         "generation": 1,
         "recipe": "471b655901f2a5ac",
         "sha256": "abfbc4c7a83c7af72886aaa5d6f45e8ba409aa42ebc1baaf61a508a7514eb350",
-        "source": "0acef7f3b40c6f0ed6f529c2ec8df2f9dc38f52a",
+        "source": "3e413945bb0d65921ab5ec751274341e6986f5ea",
         "systemLibraries": [
           "libc"
         ],
@@ -2567,11 +2575,11 @@
         "generation": 1,
         "recipe": "471b655901f2a5ac",
         "sha256": "abfbc4c7a83c7af72886aaa5d6f45e8ba409aa42ebc1baaf61a508a7514eb350",
-        "source": "0acef7f3b40c6f0ed6f529c2ec8df2f9dc38f52a",
+        "source": "3e413945bb0d65921ab5ec751274341e6986f5ea",
         "systemLibraries": [
           "libc"
         ],
-        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/Dynawo-wasm32-wasip1-4eb0d74d63821cf7.zip"
+        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/Dynawo-wasm32-wasip1-0b63a026e875e29d.zip"
       },
       "2.0.0-nightly-2292_om_1.24.4": {
         "generation": 1,
@@ -2593,11 +2601,31 @@
         ],
         "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/Dynawo-wasm32-wasip1-0b63a026e875e29d.zip"
       },
+      "2.0.0-nightly-3874_symb_jac_new": {
+        "generation": 1,
+        "recipe": "471b655901f2a5ac",
+        "sha256": "abfbc4c7a83c7af72886aaa5d6f45e8ba409aa42ebc1baaf61a508a7514eb350",
+        "source": "3e20080ceb3f1af74f2c92a5b588a0458ad8fe16",
+        "systemLibraries": [
+          "libc"
+        ],
+        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/Dynawo-wasm32-wasip1-0b63a026e875e29d.zip"
+      },
       "2.0.0-openmodelica-1.24.5": {
         "generation": 1,
         "recipe": "471b655901f2a5ac",
         "sha256": "abfbc4c7a83c7af72886aaa5d6f45e8ba409aa42ebc1baaf61a508a7514eb350",
         "source": "f1d2a3dbbbe9adc0391b1f0049bb322a3e7a5d0e",
+        "systemLibraries": [
+          "libc"
+        ],
+        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/Dynawo-wasm32-wasip1-0b63a026e875e29d.zip"
+      },
+      "2.0.0-openmodelica-1.24.5-p2": {
+        "generation": 1,
+        "recipe": "471b655901f2a5ac",
+        "sha256": "abfbc4c7a83c7af72886aaa5d6f45e8ba409aa42ebc1baaf61a508a7514eb350",
+        "source": "24d14f5db1b67855cb8e450716755052cfb59c62",
         "systemLibraries": [
           "libc"
         ],
@@ -2669,7 +2697,7 @@
       },
       "1.0.0-main": {
         "recipe": "471b655901f2a5ac",
-        "source": "dbaefead4931eb6be4b8227d10bb11b855adbfe3"
+        "source": "4e5614e9f51d37c3efe071dcb65bb71608f9c988"
       }
     },
     "ElectricalEnergyStorage": {
@@ -3092,7 +3120,7 @@
     "ExternalMedia": {
       "3.3.2": {
         "generation": 1,
-        "recipe": "91790e5301a48ddc",
+        "recipe": "45b8836e4034f8f5",
         "sha256": "0bee35ad826d1494a54002351ca42fcb3819f81dff1473ca407372680211b359",
         "source": "7d448258b3453ddd8adc38e03ec8d304fc345c6f",
         "systemLibraries": [
@@ -3100,11 +3128,11 @@
           "libc",
           "libcxx"
         ],
-        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/ExternalMedia-wasm32-wasip1-804f2ac316fbb3b4.zip"
+        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/ExternalMedia-wasm32-wasip1-31636216b81723fd.zip"
       },
       "4.0.0": {
         "generation": 1,
-        "recipe": "91790e5301a48ddc",
+        "recipe": "45b8836e4034f8f5",
         "sha256": "0bee35ad826d1494a54002351ca42fcb3819f81dff1473ca407372680211b359",
         "source": "a78cc3912f0d93a1951866b3fc28fa39d4794c67",
         "systemLibraries": [
@@ -3112,11 +3140,11 @@
           "libc",
           "libcxx"
         ],
-        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/ExternalMedia-wasm32-wasip1-804f2ac316fbb3b4.zip"
+        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/ExternalMedia-wasm32-wasip1-31636216b81723fd.zip"
       },
       "4.1.1": {
         "generation": 1,
-        "recipe": "91790e5301a48ddc",
+        "recipe": "45b8836e4034f8f5",
         "sha256": "5528b01c8e2c559f218dbf066f537b732847205e7853a026079dd0e3fb42839b",
         "source": "e529e89a9096ababe60cdc0a2e5d6144af5b2104",
         "systemLibraries": [
@@ -3124,11 +3152,11 @@
           "libc",
           "libcxx"
         ],
-        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/ExternalMedia-wasm32-wasip1-08bb2e5a04d550e2.zip"
+        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/ExternalMedia-wasm32-wasip1-46525f731c2dcba3.zip"
       },
       "4.1.2": {
         "generation": 1,
-        "recipe": "91790e5301a48ddc",
+        "recipe": "45b8836e4034f8f5",
         "sha256": "5528b01c8e2c559f218dbf066f537b732847205e7853a026079dd0e3fb42839b",
         "source": "613f97aae371208cd82efc7f2354c707e1554e8f",
         "systemLibraries": [
@@ -3136,7 +3164,7 @@
           "libc",
           "libcxx"
         ],
-        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/ExternalMedia-wasm32-wasip1-1170b9ff176a8802.zip"
+        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/ExternalMedia-wasm32-wasip1-5cb5d36f789129c8.zip"
       }
     },
     "ExternalMemoryLib": {
@@ -3643,7 +3671,7 @@
         "generation": 1,
         "recipe": "471b655901f2a5ac",
         "sha256": "648854ed836474e6225f8ab5075bf0937e8da557f90f091969d4d1d14e9493a8",
-        "source": "7d578c0f5296cbea426f033d03a5d1993cdfc100",
+        "source": "ad8f41b362f6415f29ab9b8ee903f32014b6a7ed",
         "systemLibraries": [
           "libc"
         ],
@@ -3781,12 +3809,12 @@
         ],
         "generation": 1,
         "recipe": "471b655901f2a5ac",
-        "sha256": "2d293294d3bf0f64a3c256df2da988a3a4449cb7e5369c1a9fb62adfa13df047",
-        "source": "55e03f2f75a93ee442af8d6e59fa164a3d997f57",
+        "sha256": "886b826007f8ba600e1badc81e31e19ac11470e0da5a33a5322bad836991c3aa",
+        "source": "64f75005aa537fe0a221ea6d8c9e700dc79d1fb2",
         "systemLibraries": [
           "libc"
         ],
-        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/IDEAS-wasm32-wasip1-101a4507c442152c.zip"
+        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/IDEAS-wasm32-wasip1-c48c47e0573f4999.zip"
       }
     },
     "Icons": {
@@ -4052,7 +4080,7 @@
       },
       "2.4.0-master": {
         "recipe": "471b655901f2a5ac",
-        "source": "2cfb4649228ccc4d888ce3d87255657785aa9135"
+        "source": "13664937faee6424b6d8e43003d03fb709286467"
       }
     },
     "LibRAS": {
@@ -7762,8 +7790,8 @@
         ],
         "generation": 1,
         "recipe": "471b655901f2a5ac",
-        "sha256": "a694b50c674698ba04cb9d3780982fe13a3697df7501bcb2a21d1f892d97a9ac",
-        "source": "b99016f6ccf8685d95ef7c6169b0b2268a19ac48",
+        "sha256": "ef5c1bfaf974b7e76d984fe759f03e65be53be9aff91be84fe9e5e5bebbb2f47",
+        "source": "6037fd93e75844dcfc7913e555def45c764311cf",
         "systemLibraries": [
           "libc"
         ],
@@ -8134,6 +8162,15 @@
         "source": "0416c8575321f181c430b11272d9987957ede12b"
       }
     },
+    "MultiPhaseMixture": {
+      "1.0.0": {
+        "failed": [
+          "MultiPhaseMixture.Templates.ExternalTwoPhaseMixture.Auxilary.fugacity_pTN"
+        ],
+        "recipe": "471b655901f2a5ac",
+        "source": "b82e39f9ec44757503d46ecf5dc39d1fac598ed6"
+      }
+    },
     "NcDataReader2": {
       "2.4.0": {
         "generation": 1,
@@ -8211,7 +8248,7 @@
       },
       "main": {
         "recipe": "471b655901f2a5ac",
-        "source": "16b6f46b314dba5594b5a26092bdddadd59d08eb"
+        "source": "613e63846f17d16768bd6440719a1f2f07ea0688"
       }
     },
     "ObjectStab": {
@@ -8421,7 +8458,7 @@
       },
       "3.2.0-dev": {
         "recipe": "471b655901f2a5ac",
-        "source": "a8c84de9f3d3721b4cdca3c40bbedc2b040b185c"
+        "source": "1ae6ec995163de15430bf84f41abfb386ff02711"
       }
     },
     "OpenIWPI": {
@@ -8676,6 +8713,14 @@
       "26.11.0-main": {
         "recipe": "471b655901f2a5ac",
         "source": "dd5e08abbf9728d9a3ff2555e50b0ca2c649e86f"
+      },
+      "26.11.1": {
+        "recipe": "471b655901f2a5ac",
+        "source": "2da3fd4e776f7653aa3502ab5f90602e9f5193f5"
+      },
+      "26.11.1-main": {
+        "recipe": "471b655901f2a5ac",
+        "source": "2da3fd4e776f7653aa3502ab5f90602e9f5193f5"
       },
       "26.9.0-rc.1": {
         "recipe": "471b655901f2a5ac",
@@ -9479,7 +9524,7 @@
       },
       "2.4.0-master": {
         "recipe": "471b655901f2a5ac",
-        "source": "2cfb4649228ccc4d888ce3d87255657785aa9135"
+        "source": "13664937faee6424b6d8e43003d03fb709286467"
       }
     },
     "Servomechanisms": {
@@ -9950,11 +9995,11 @@
       },
       "1.4.1": {
         "recipe": "471b655901f2a5ac",
-        "source": "a2faa411bc7ac7de9b46c5c30b6850505cc05dac"
+        "source": "83570e7a9ceefeb5fd2e23e26c6f1f1ca923ca1a"
       },
       "1.4.1-main": {
         "recipe": "471b655901f2a5ac",
-        "source": "2ccfd7e2d05b36ac91be0007a4c8db310c3b4d3f"
+        "source": "3841ba7199e1c7fec97d3c3978628996e32eb690"
       }
     },
     "TransiEnt": {
@@ -9979,6 +10024,14 @@
       "0.3.4-main": {
         "recipe": "471b655901f2a5ac",
         "source": "92541b6f6aa76fd510983a25afd3082377b4028f"
+      },
+      "0.4.0": {
+        "recipe": "471b655901f2a5ac",
+        "source": "c326a87fe1a3f01447ecd2d9d33394746554b0d4"
+      },
+      "0.4.0-main": {
+        "recipe": "471b655901f2a5ac",
+        "source": "c326a87fe1a3f01447ecd2d9d33394746554b0d4"
       }
     },
     "UserInteraction": {
@@ -10167,10 +10220,10 @@
   },
   "systemLibraries": {
     "ExternalMediaLib": {
-      "sha256": "9b1611b574fe854cc229b7376e14af99ec5169373d85a1a81e6c4ffefc7f00d5",
+      "sha256": "26f73b137beba5cd52064b30ba063b78f9c4a350b646758e117ca6e54dc28664",
       "spec": "66a0e233673399fb",
       "version": "4.1.2",
-      "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/system/ExternalMediaLib-4.1.2-wasm32-wasip1-9b1611b574fe854c.zip"
+      "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/system/ExternalMediaLib-4.1.2-wasm32-wasip1-26f73b137beba5cd.zip"
     },
     "ModelicaSDF": {
       "sha256": "604e842ef088a1323e5bf11edc2855c0a38c88676a01dd9d7c0f4fef047cc580",

@@ -228,7 +228,7 @@
             "version": "3.0.1-main"
           }
         },
-        "sha": "e5df9a8da27833ee391c2f7a0adbcd80278f47d2"
+        "sha": "95609deec799e01eacdc4a6ba1c8b05413be08fe"
       },
       "v0.2.0": {
         "libs": {
@@ -1504,7 +1504,7 @@
             "version": "11.1.3-maint.11.x"
           }
         },
-        "sha": "f13c82c115bbe148b37f144c7eb21390ca1520c8"
+        "sha": "f0f91e1e1e2b686381ca6c1bfea515e48a150743"
       },
       "maint.12.x": {
         "libs": {
@@ -1540,7 +1540,7 @@
             "version": "12.1.3-maint.12.x"
           }
         },
-        "sha": "8b64d835dbacd6e4f140a016ad7a635227dc345f"
+        "sha": "8a394dc72216f9746c65ff029eac93f5de695fe0"
       },
       "maint.13.x": {
         "libs": {
@@ -1578,7 +1578,7 @@
             "version": "13.0.2-maint.13.x"
           }
         },
-        "sha": "5e8282ae8930ed96008e01acc6096c08b0835edf"
+        "sha": "c6bf63199bf30821d6fc6e7cd4d83407bfda8fb3"
       },
       "maint.7.0.x": {
         "libs": {
@@ -1721,7 +1721,7 @@
             "version": "15.0.0-master"
           }
         },
-        "sha": "bdc6ba43168f05e0c0f1c524a303791ddc0515bc"
+        "sha": "d5cdee89f411a18d55c226dc5716fb65b9a032e9"
       },
       "v1.4_build1": {
         "libs": {
@@ -2753,21 +2753,21 @@
               "Complex": "4.0.0",
               "Modelica": "4.0.0"
             },
-            "version": "main"
+            "version": "1.0.0-main"
           },
           "CRML_test": {
             "path": "libraries/modelica/CRML_test",
             "uses": {
               "Modelica": "4.0.0"
             },
-            "version": "main"
+            "version": "1.0.0-main"
           },
           "CRMLtoModelica": {
             "path": "libraries/modelica/CRMLtoModelica.mo",
             "version": "main"
           }
         },
-        "sha": "96291b7621cb3245c00cf2013da87aa71da4d6d3"
+        "sha": "c89c839eff83bcb2fe77da0ca804b0e953e81e5f"
       },
       "web-1.0.0": {
         "libs": {
@@ -4155,24 +4155,24 @@
           "Dynawo": {
             "path": "dynawo/sources/Models/Modelica/Dynawo",
             "uses": {
-              "Modelica": "3.2.3"
+              "Modelica": "4.1.0"
             },
             "version": "2.0.0-master"
           }
         },
-        "sha": "0acef7f3b40c6f0ed6f529c2ec8df2f9dc38f52a"
+        "sha": "3e413945bb0d65921ab5ec751274341e6986f5ea"
       },
       "nightly": {
         "libs": {
           "Dynawo": {
             "path": "dynawo/sources/Models/Modelica/Dynawo",
             "uses": {
-              "Modelica": "3.2.3"
+              "Modelica": "4.1.0"
             },
             "version": "2.0.0-nightly"
           }
         },
-        "sha": "0acef7f3b40c6f0ed6f529c2ec8df2f9dc38f52a"
+        "sha": "3e413945bb0d65921ab5ec751274341e6986f5ea"
       },
       "nightly-2292_om_1.24.4": {
         "libs": {
@@ -4197,6 +4197,18 @@
           }
         },
         "sha": "018b2d608584fae3fbb1b750bab9961cbd3ce7f6"
+      },
+      "nightly-3874_symb_jac_new": {
+        "libs": {
+          "Dynawo": {
+            "path": "dynawo/sources/Models/Modelica/Dynawo",
+            "uses": {
+              "Modelica": "3.2.3"
+            },
+            "version": "2.0.0-nightly-3874_symb_jac_new"
+          }
+        },
+        "sha": "3e20080ceb3f1af74f2c92a5b588a0458ad8fe16"
       },
       "nightly-release": {
         "libs": {
@@ -4233,6 +4245,18 @@
           }
         },
         "sha": "f1d2a3dbbbe9adc0391b1f0049bb322a3e7a5d0e"
+      },
+      "openmodelica-1.24.5-p2": {
+        "libs": {
+          "Dynawo": {
+            "path": "dynawo/sources/Models/Modelica/Dynawo",
+            "uses": {
+              "Modelica": "3.2.3"
+            },
+            "version": "2.0.0-openmodelica-1.24.5-p2"
+          }
+        },
+        "sha": "24d14f5db1b67855cb8e450716755052cfb59c62"
       },
       "v0.1.0": {
         "libs": {
@@ -4443,12 +4467,12 @@
           "Dynawo": {
             "path": "dynawo/sources/Models/Modelica/Dynawo",
             "uses": {
-              "Modelica": "3.2.3"
+              "Modelica": "4.1.0"
             },
             "version": "2.0.0-Master"
           }
         },
-        "sha": "0acef7f3b40c6f0ed6f529c2ec8df2f9dc38f52a"
+        "sha": "3e413945bb0d65921ab5ec751274341e6986f5ea"
       }
     }
   },
@@ -4712,7 +4736,7 @@
             "version": "1.0.0-main"
           }
         },
-        "sha": "dbaefead4931eb6be4b8227d10bb11b855adbfe3"
+        "sha": "4e5614e9f51d37c3efe071dcb65bb71608f9c988"
       },
       "v1.0.0": {
         "libs": {
@@ -6473,7 +6497,7 @@
             "version": "4.0.0-master"
           }
         },
-        "sha": "7d578c0f5296cbea426f033d03a5d1993cdfc100"
+        "sha": "ad8f41b362f6415f29ab9b8ee903f32014b6a7ed"
       },
       "v3.0.0": {
         "libs": {
@@ -6505,7 +6529,7 @@
             "version": "4.0.0-master"
           }
         },
-        "sha": "55e03f2f75a93ee442af8d6e59fa164a3d997f57"
+        "sha": "64f75005aa537fe0a221ea6d8c9e700dc79d1fb2"
       },
       "v1.0.0": {
         "libs": {
@@ -8919,7 +8943,7 @@
             "version": "2.2.0-master"
           }
         },
-        "sha": "b99016f6ccf8685d95ef7c6169b0b2268a19ac48"
+        "sha": "6037fd93e75844dcfc7913e555def45c764311cf"
       },
       "v1.0": {
         "libs": {
@@ -10195,7 +10219,7 @@
             "version": "main"
           }
         },
-        "sha": "16b6f46b314dba5594b5a26092bdddadd59d08eb"
+        "sha": "613e63846f17d16768bd6440719a1f2f07ea0688"
       },
       "v1.2.7": {
         "libs": {
@@ -10657,7 +10681,7 @@
             "version": "3.2.0-dev"
           }
         },
-        "sha": "a8c84de9f3d3721b4cdca3c40bbedc2b040b185c"
+        "sha": "1ae6ec995163de15430bf84f41abfb386ff02711"
       },
       "v1.0.0": {
         "libs": {
@@ -11373,10 +11397,10 @@
             "uses": {
               "Modelica": "4.0.0"
             },
-            "version": "26.11.0-main"
+            "version": "26.11.1-main"
           }
         },
-        "sha": "dd5e08abbf9728d9a3ff2555e50b0ca2c649e86f"
+        "sha": "2da3fd4e776f7653aa3502ab5f90602e9f5193f5"
       },
       "v25.04-beta.1": {
         "libs": {
@@ -11579,6 +11603,21 @@
           }
         },
         "sha": "4f678bfe9ee9571fc7a48e39316609b25282a202"
+      },
+      "v26.11.1": {
+        "libs": {
+          "Pharmacolibrary": {
+            "convertFromVersion": [
+              "25.9.0"
+            ],
+            "path": "Pharmacolibrary",
+            "uses": {
+              "Modelica": "4.0.0"
+            },
+            "version": "26.11.1"
+          }
+        },
+        "sha": "2da3fd4e776f7653aa3502ab5f90602e9f5193f5"
       }
     }
   },
@@ -12814,26 +12853,6 @@
         },
         "sha": "b3e7eda0a920cd8925697376b210e7a5802b80ad"
       },
-      "v1.5.1-beta.1": {
-        "libs": {
-          "PlanarMechanics": {
-            "convertFromVersion": [
-              "1.3.0",
-              "1.4.0",
-              "1.4.1"
-            ],
-            "path": "PlanarMechanics",
-            "provides": [
-              "1.5.0"
-            ],
-            "uses": {
-              "Modelica": "4.0.0"
-            },
-            "version": "1.5.1-beta.1"
-          }
-        },
-        "sha": "995e4d9d2395d025af870a6251f4d0e781c6dd98"
-      },
       "v1.6.0": {
         "libs": {
           "PlanarMechanics": {
@@ -12853,27 +12872,6 @@
         },
         "sha": "3ae99d218bf1331901efb7c93569f44b9c3c573a"
       },
-      "v1.6.0-alpha": {
-        "libs": {
-          "PlanarMechanics": {
-            "convertFromVersion": [
-              "1.3.0",
-              "1.4.0",
-              "1.4.1"
-            ],
-            "path": "PlanarMechanics",
-            "provides": [
-              "1.5.0",
-              "1.5.1"
-            ],
-            "uses": {
-              "Modelica": "4.0.0"
-            },
-            "version": "1.6.0-alpha"
-          }
-        },
-        "sha": "a57a6ef5429d30f1141f9b54df87ca894f31a13d"
-      },
       "v1.7.0": {
         "libs": {
           "PlanarMechanics": {
@@ -12892,28 +12890,6 @@
               "Modelica": "4.1.0"
             },
             "version": "1.7.0"
-          }
-        },
-        "sha": "8cfd91913caf663ee4b7918790165a266f477f95"
-      },
-      "v1.7.0-alpha": {
-        "libs": {
-          "PlanarMechanics": {
-            "convertFromVersion": [
-              "1.3.0",
-              "1.4.0",
-              "1.4.1",
-              "1.5.0",
-              "1.5.1"
-            ],
-            "path": "PlanarMechanics",
-            "provides": [
-              "1.6.0"
-            ],
-            "uses": {
-              "Modelica": "4.1.0"
-            },
-            "version": "1.7.0-alpha"
           }
         },
         "sha": "8cfd91913caf663ee4b7918790165a266f477f95"
@@ -12939,26 +12915,6 @@
           }
         },
         "sha": "0a6b44951b4f012a61e3528af5a87ede3c0158d6"
-      },
-      "v2.0.0-alpha": {
-        "libs": {
-          "PlanarMechanics": {
-            "convertFromVersion": [
-              "1.3.0",
-              "1.4.0",
-              "1.4.1",
-              "1.5.0",
-              "1.5.1",
-              "1.6.0"
-            ],
-            "path": "PlanarMechanics",
-            "uses": {
-              "Modelica": "4.1.0"
-            },
-            "version": "2.0.0-dev"
-          }
-        },
-        "sha": "b96c772fb56b5e38211b953405f1f2e306544072"
       }
     }
   },
@@ -13737,7 +13693,7 @@
             "version": "2.4.0-master"
           }
         },
-        "sha": "2cfb4649228ccc4d888ce3d87255657785aa9135"
+        "sha": "13664937faee6424b6d8e43003d03fb709286467"
       },
       "v1.0.0": {
         "libs": {
@@ -15053,7 +15009,7 @@
             "version": "1.4.1-main"
           }
         },
-        "sha": "2ccfd7e2d05b36ac91be0007a4c8db310c3b4d3f"
+        "sha": "3841ba7199e1c7fec97d3c3978628996e32eb690"
       },
       "v0.1-beta": {
         "libs": {
@@ -15261,7 +15217,7 @@
             "version": "1.4.1"
           }
         },
-        "sha": "a2faa411bc7ac7de9b46c5c30b6850505cc05dac"
+        "sha": "83570e7a9ceefeb5fd2e23e26c6f1f1ca923ca1a"
       }
     }
   },
@@ -15372,17 +15328,29 @@
         },
         "sha": "92541b6f6aa76fd510983a25afd3082377b4028f"
       },
+      "0.4.0": {
+        "libs": {
+          "URDFModelica": {
+            "path": "URDFModelica",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "0.4.0"
+          }
+        },
+        "sha": "c326a87fe1a3f01447ecd2d9d33394746554b0d4"
+      },
       "main": {
         "libs": {
           "URDFModelica": {
             "path": "URDFModelica",
             "uses": {
-              "Modelica": "4.0.0"
+              "Modelica": "4.1.0"
             },
-            "version": "0.3.4-main"
+            "version": "0.4.0-main"
           }
         },
-        "sha": "92541b6f6aa76fd510983a25afd3082377b4028f"
+        "sha": "c326a87fe1a3f01447ecd2d9d33394746554b0d4"
       }
     }
   },

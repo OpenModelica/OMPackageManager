@@ -369,3 +369,7 @@ Unit tests can be run with:
 ```bash
 python -m unittest discover -s tests
 ```
+
+## License
+
+This project is licensed under the OSMC Public License (OSMC-PL) version 1.8. See [OSMC-License.txt](OSMC-License.txt).
