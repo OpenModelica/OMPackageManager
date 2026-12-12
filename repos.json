@@ -323,6 +323,15 @@
       ["*", "noSupport"]
     ]
   },
+  "CryogenicHeatExchange": {
+    "names": ["CryogenicHeatExchange"],
+    "github": "VladReshetov/CryogenicHeatExchange",
+    "github-releases": "CryogenicHeatExchange-*.zip",
+    "github-releases-only": true,
+    "support": [
+      ["*", "noSupport"]
+    ]
+  },
   "DeployStructLib": {
     "names": ["DeployStructLib"],
     "github": "ATAEngineering/DeployStructLib",
