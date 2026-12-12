@@ -120,6 +120,7 @@
   "BLDC": {
     "names": ["BLDC"],
     "github": "AHaumer/BLDC",
+    "branches": {"main": "main"},
     "support": [
       ["prerelease", "noSupport"],
       ["*", "support"]
