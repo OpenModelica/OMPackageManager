@@ -1025,13 +1025,13 @@
         ],
         "generation": 1,
         "recipe": "95e5faa2565ca1b8",
-        "sha256": "140bafbde4bfeb355cbc93f309fe38dd70837b722f0ec921685da60acd0c4b37",
-        "source": "f13c82c115bbe148b37f144c7eb21390ca1520c8",
+        "sha256": "813ac073b793b969b2c8d8f4a2a64b0728a6ef6cc459c798defc668072614a8f",
+        "source": "f0f91e1e1e2b686381ca6c1bfea515e48a150743",
         "systemLibraries": [
           "cpython",
           "libc"
         ],
-        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/Buildings-wasm32-wasip1-3949d5abb61b5012.zip"
+        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/Buildings-wasm32-wasip1-d80d7c3f38fcaa6e.zip"
       },
       "12.0.0": {
         "failed": [
