@@ -4640,14 +4640,14 @@
             ],
             "path": "EMOTH",
             "uses": {
-              "Modelica": "4.0.0",
-              "ModelicaServices": "4.0.0",
-              "VehicleInterfaces": "2.0.1"
+              "Modelica": "4.1.0",
+              "ModelicaServices": "4.1.0",
+              "VehicleInterfaces": "2.0.2"
             },
             "version": "1.9.1-master"
           }
         },
-        "sha": "1beb919f0c3d353902854cc20c83ab664d5a8c35"
+        "sha": "19377dc3b4ec95318bcc7b82d056294bc1376380"
       },
       "v.1.9.1": {
         "libs": {
@@ -5909,12 +5909,12 @@
           "FluxTubesExtension": {
             "path": "FluxTubesExtension",
             "uses": {
-              "Modelica": "4.0.0"
+              "Modelica": "4.1.0"
             },
             "version": "1.2.0-main"
           }
         },
-        "sha": "ce5d772efe327fca1b004db39a5b548e8ba8c7bc"
+        "sha": "7035af0c890d88f6d2ea414c9ecf7f84db5fbfe7"
       }
     }
   },
@@ -7201,12 +7201,12 @@
           "MagLev": {
             "path": "MagLev",
             "uses": {
-              "Modelica": "4.0.0"
+              "Modelica": "4.1.0"
             },
             "version": "2.3.0-main"
           }
         },
-        "sha": "34afdc6b811ed496391c667edac244a48cd2331a"
+        "sha": "f3ecec61e43c78795fe9d0737d56c04b7f1f3c14"
       },
       "v2.3.0": {
         "libs": {
@@ -11062,12 +11062,12 @@
           "PLL": {
             "path": "PLL",
             "uses": {
-              "Modelica": "4.0.0"
+              "Modelica": "4.1.0"
             },
             "version": "1.1.0-main"
           }
         },
-        "sha": "2fa5675702292534d177df082e5f6f23468c99c7"
+        "sha": "426a4b8f1f9021cb10fd35df3c12f582e0039757"
       },
       "v1.0.1": {
         "libs": {
