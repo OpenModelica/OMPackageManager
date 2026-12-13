@@ -113,8 +113,7 @@
     "github": "AHaumer/BikeTrailer",
     "branches": {"main": "main"},
     "support": [
-      ["prerelease", "noSupport"],
-      ["*", "support"]
+      ["*", "fullSupport"]
     ]
   },
   "BLDC": {
@@ -122,8 +121,7 @@
     "github": "AHaumer/BLDC",
     "branches": {"main": "main"},
     "support": [
-      ["prerelease", "noSupport"],
-      ["*", "support"]
+      ["*", "fullSupport"]
     ]
   },
   "BioChem": {
@@ -253,7 +251,6 @@
     "github": "AHaumer/ChaoticCircuits",
     "branches": {"main": "main"},
     "support": [
-      ["prerelease", "noSupport"],
       ["*", "support"]
     ]
   },
@@ -339,8 +336,7 @@
     "github": "AHaumer/DCDC",
     "branches": {"main": "main"},
     "support": [
-      ["prerelease", "noSupport"],
-      ["*", "experimental"]
+      ["*", "fullSupport"]
     ]
   },
   "DESLib": {
@@ -376,8 +372,7 @@
     "github": "AHaumer/DriveControl",
     "branches": {"master": "master"},
     "support": [
-      ["prerelease", "noSupport"],
-      ["*", "experimental"]
+      ["*", "fullSupport"]
     ]
   },
   "DrivingCycles": {
@@ -448,8 +443,7 @@
     "github": "AHaumer/ElectricBraking",
     "branches": {"main": "main"},
     "support": [
-      ["prerelease", "noSupport"],
-      ["*", "support"]
+      ["*", "fullSupport"]
     ]
   },
   "ElectroMechanicalDrives": {
@@ -466,7 +460,6 @@
     "github": "AHaumer/EMOTH",
     "branches": {"master": "master"},
     "support": [
-      ["prerelease", "noSupport"],
       ["*", "experimental"]
     ]
   },
@@ -653,8 +646,7 @@
     "github": "AHaumer/FluxTubesExtension",
     "branches": {"main": "main"},
     "support": [
-      ["prerelease", "noSupport"],
-      ["*", "noSupport"]
+      ["*", "fullSupport"]
     ]
   },
   "FMITest": {
@@ -680,8 +672,7 @@
     "github": "AHaumer/FosterCauer",
     "branches": {"main": "main"},
     "support": [
-      ["prerelease", "noSupport"],
-      ["*", "experimental"]
+      ["*", "fullSupport"]
     ]
   },
   "FractionalOrder": {
@@ -851,8 +842,7 @@
     "github": "AHaumer/MagLev",
     "branches": {"main": "main"},
     "support": [
-      ["prerelease", "noSupport"],
-      ["*", "experimental"]
+      ["*", "fullSupport"]
     ]
   },
   "ManualTracking": {
@@ -1414,8 +1404,7 @@
     "github": "AHaumer/PLL",
     "branches": {"main": "main"},
     "support": [
-      ["prerelease", "noSupport"],
-      ["*", "support"]
+      ["*", "fullSupport"]
     ]
   },
   "PowerGrids": {
