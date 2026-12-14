@@ -253,6 +253,7 @@
     "github": "AHaumer/ChaoticCircuits",
     "branches": {"main": "main"},
     "support": [
+      ["prerelease", "noSupport"],
       ["*", "support"]
     ]
   },
@@ -465,6 +466,7 @@
     "github": "AHaumer/EMOTH",
     "branches": {"master": "master"},
     "support": [
+      ["prerelease", "noSupport"],
       ["*", "experimental"]
     ]
   },
