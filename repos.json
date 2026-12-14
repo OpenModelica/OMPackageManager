@@ -254,7 +254,7 @@
     "branches": {"main": "main"},
     "support": [
       ["prerelease", "noSupport"],
-      ["*", "support"]
+      ["*", "fullSupport"]
     ]
   },
   "Chemical": {
