@@ -113,6 +113,7 @@
     "github": "AHaumer/BikeTrailer",
     "branches": {"main": "main"},
     "support": [
+      ["prerelease", "noSupport"],
       ["*", "fullSupport"]
     ]
   },
@@ -121,6 +122,7 @@
     "github": "AHaumer/BLDC",
     "branches": {"main": "main"},
     "support": [
+      ["prerelease", "noSupport"],
       ["*", "fullSupport"]
     ]
   },
@@ -336,6 +338,7 @@
     "github": "AHaumer/DCDC",
     "branches": {"main": "main"},
     "support": [
+      ["prerelease", "noSupport"],
       ["*", "fullSupport"]
     ]
   },
@@ -372,6 +375,7 @@
     "github": "AHaumer/DriveControl",
     "branches": {"master": "master"},
     "support": [
+      ["prerelease", "noSupport"],
       ["*", "fullSupport"]
     ]
   },
@@ -443,6 +447,7 @@
     "github": "AHaumer/ElectricBraking",
     "branches": {"main": "main"},
     "support": [
+      ["prerelease", "noSupport"],
       ["*", "fullSupport"]
     ]
   },
@@ -646,6 +651,7 @@
     "github": "AHaumer/FluxTubesExtension",
     "branches": {"main": "main"},
     "support": [
+      ["prerelease", "noSupport"],
       ["*", "fullSupport"]
     ]
   },
@@ -672,6 +678,7 @@
     "github": "AHaumer/FosterCauer",
     "branches": {"main": "main"},
     "support": [
+      ["prerelease", "noSupport"],
       ["*", "fullSupport"]
     ]
   },
@@ -842,6 +849,7 @@
     "github": "AHaumer/MagLev",
     "branches": {"main": "main"},
     "support": [
+      ["prerelease", "noSupport"],
       ["*", "fullSupport"]
     ]
   },
@@ -1404,6 +1412,7 @@
     "github": "AHaumer/PLL",
     "branches": {"main": "main"},
     "support": [
+      ["prerelease", "noSupport"],
       ["*", "fullSupport"]
     ]
   },
