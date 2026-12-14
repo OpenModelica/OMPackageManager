@@ -3898,7 +3898,7 @@
             "version": "1.0.0-main"
           }
         },
-        "sha": "58747c4851e639fe854bb83a6ba1a38a2ee2cc6a"
+        "sha": "00343c1b16975dd8998b133f2b6086112fe37947"
       },
       "v1.0.0": {
         "libs": {
@@ -3911,6 +3911,18 @@
           }
         },
         "sha": "0e8a5b18ed51ac908da7265fb248808f5ccfd13a"
+      },
+      "v1.0.1": {
+        "libs": {
+          "DCDC": {
+            "path": "DCDC",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.0.1"
+          }
+        },
+        "sha": "490ac6f1103e5a8fa89e6a29f568afaf7d243ec0"
       }
     }
   },
@@ -4095,10 +4107,10 @@
             "uses": {
               "Modelica": "4.1.0"
             },
-            "version": "2.6.0-dev"
+            "version": "2.0.0-master"
           }
         },
-        "sha": "281fbdd89b553fcbaa48f6d3a28b3ca5c1792fcf"
+        "sha": "7095d3f25f5e1d2dad825a2e7873aa2d36af7d06"
       },
       "v2.4.0": {
         "libs": {
@@ -4130,6 +4142,21 @@
           }
         },
         "sha": "9acb7f10f9a5c2d0f9e4acd76bdbd03354dbcea3"
+      },
+      "v2.5.1": {
+        "libs": {
+          "DriveControl": {
+            "path": "DriveControl",
+            "provides": [
+              "4.0.0"
+            ],
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "2.5.1"
+          }
+        },
+        "sha": "9036a014c0cc629869dfc67977f58752388e95dd"
       }
     }
   },
@@ -10423,7 +10450,7 @@
             "version": "main"
           }
         },
-        "sha": "613e63846f17d16768bd6440719a1f2f07ea0688"
+        "sha": "22f091cbd0ba9a39d35486ead09ec073ec2af42f"
       },
       "v1.2.7": {
         "libs": {
@@ -10436,6 +10463,18 @@
           }
         },
         "sha": "a301823dd5c5b38e5d8de3acd0165a8920e80cec"
+      },
+      "v1.2.8": {
+        "libs": {
+          "OMLET": {
+            "path": "OMLET",
+            "uses": {
+              "Modelica": "4.0.0"
+            },
+            "version": "1.2.8"
+          }
+        },
+        "sha": "c3f04e2ddb5e42a56c8cd0887ece7e4abe578ba8"
       }
     }
   },
