@@ -1988,6 +1988,10 @@
         "recipe": "471b655901f2a5ac",
         "source": "188b30b773c5f76c26cac1fc885cb6aa362dedc0"
       },
+      "2.0.0-main": {
+        "recipe": "471b655901f2a5ac",
+        "source": "261a965d73ef4b8777dcaa96100d05f37b339670"
+      },
       "2.1.0": {
         "recipe": "471b655901f2a5ac",
         "source": "17c7ee110c6bdaa4a6816725e380e41dc5f0bd0a"
@@ -2023,6 +2027,14 @@
       "2.5.0-main": {
         "recipe": "471b655901f2a5ac",
         "source": "988ef7c7de4b84cb895ca86090acb7f1580c1351"
+      },
+      "2.5.1": {
+        "recipe": "471b655901f2a5ac",
+        "source": "5b024e1ca03776dfb8e88fdb1e142147637959eb"
+      },
+      "2.5.2": {
+        "recipe": "471b655901f2a5ac",
+        "source": "cc0300810f817316db81b9bd07edcfc87552da7f"
       },
       "2.6.0-dev": {
         "recipe": "471b655901f2a5ac",
@@ -2727,7 +2739,11 @@
       },
       "1.0.0-main": {
         "recipe": "471b655901f2a5ac",
-        "source": "4e5614e9f51d37c3efe071dcb65bb71608f9c988"
+        "source": "4d6d49ad5bbff2ab642354a0ad8c7d78b60c0a51"
+      },
+      "1.0.1": {
+        "recipe": "471b655901f2a5ac",
+        "source": "f86967da555eb5b731225eb2a9ed190e9cbf6bf3"
       }
     },
     "ElectricalEnergyStorage": {
@@ -3501,6 +3517,10 @@
         "recipe": "471b655901f2a5ac",
         "source": "74790b9db047de448b39697abb8761badf81db7e"
       },
+      "1.0.0-main": {
+        "recipe": "471b655901f2a5ac",
+        "source": "e026f999e9eced05506974c942aeaec976b351ec"
+      },
       "1.1.0": {
         "recipe": "471b655901f2a5ac",
         "source": "ed89e2fb9589bada1cf21bf3bc673ebf9f6fce2c"
@@ -3528,6 +3548,10 @@
       "1.4.1-main": {
         "recipe": "471b655901f2a5ac",
         "source": "b2ab10c341b5321c7fb829421fc48d465cd9bb52"
+      },
+      "1.4.2": {
+        "recipe": "471b655901f2a5ac",
+        "source": "02c6f557f3bb1c28e82582d9266264d91fd448c8"
       }
     },
     "FractionalOrder": {

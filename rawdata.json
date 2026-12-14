@@ -2818,10 +2818,10 @@
             "uses": {
               "Modelica": "4.1.0"
             },
-            "version": "2.6.0-dev"
+            "version": "2.0.0-main"
           }
         },
-        "sha": "f536fb8b6c685ee99d305d42cc8359566284fa1b"
+        "sha": "261a965d73ef4b8777dcaa96100d05f37b339670"
       },
       "v1.1.0": {
         "libs": {
@@ -3062,6 +3062,30 @@
           }
         },
         "sha": "22c62281a3bc6e49231253dbb976fa7f87ec763b"
+      },
+      "v2.5.1": {
+        "libs": {
+          "ChaoticCircuits": {
+            "path": "ChaoticCircuits",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "2.5.1"
+          }
+        },
+        "sha": "5b024e1ca03776dfb8e88fdb1e142147637959eb"
+      },
+      "v2.5.2": {
+        "libs": {
+          "ChaoticCircuits": {
+            "path": "ChaoticCircuits",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "2.5.2"
+          }
+        },
+        "sha": "cc0300810f817316db81b9bd07edcfc87552da7f"
       }
     }
   },
@@ -4804,7 +4828,7 @@
             "version": "1.0.0-main"
           }
         },
-        "sha": "4e5614e9f51d37c3efe071dcb65bb71608f9c988"
+        "sha": "4d6d49ad5bbff2ab642354a0ad8c7d78b60c0a51"
       },
       "v1.0.0": {
         "libs": {
@@ -4817,6 +4841,18 @@
           }
         },
         "sha": "118f4e32fd498e5af869fd011b53d38b65660918"
+      },
+      "v1.0.1": {
+        "libs": {
+          "ElectricBraking": {
+            "path": "ElectricBraking",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.0.1"
+          }
+        },
+        "sha": "f86967da555eb5b731225eb2a9ed190e9cbf6bf3"
       }
     }
   },
@@ -6044,10 +6080,10 @@
             "uses": {
               "Modelica": "4.1.0"
             },
-            "version": "1.4.1-main"
+            "version": "1.0.0-main"
           }
         },
-        "sha": "b2ab10c341b5321c7fb829421fc48d465cd9bb52"
+        "sha": "e026f999e9eced05506974c942aeaec976b351ec"
       },
       "v1.0.0": {
         "libs": {
@@ -6072,6 +6108,18 @@
           }
         },
         "sha": "b2ab10c341b5321c7fb829421fc48d465cd9bb52"
+      },
+      "v1.4.2": {
+        "libs": {
+          "FosterCauer": {
+            "path": "FosterCauer",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.4.2"
+          }
+        },
+        "sha": "02c6f557f3bb1c28e82582d9266264d91fd448c8"
       }
     }
   },
