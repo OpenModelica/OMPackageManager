@@ -777,10 +777,10 @@
               "Modelica": "4.1.0",
               "ModelicaServices": "4.1.0"
             },
-            "version": "2.1.0-main"
+            "version": "2.0.0-main"
           }
         },
-        "sha": "0565a99e9e38a5c52ce1ad09d9ae194cff77e1f4"
+        "sha": "2dc8bffc0e1e5be14290bd74a00474ad9c617422"
       },
       "v1.0.0": {
         "libs": {
@@ -878,6 +878,20 @@
           }
         },
         "sha": "485efe8c9c0ac8d7e06edd146479f58564765d24"
+      },
+      "v2.1.1": {
+        "libs": {
+          "BLDC": {
+            "path": "BLDC",
+            "uses": {
+              "Complex": "4.1.0",
+              "Modelica": "4.1.0",
+              "ModelicaServices": "4.1.0"
+            },
+            "version": "2.1.1"
+          }
+        },
+        "sha": "7f30ea4f4e52bbccae5b9a43850d298cecaf86d5"
       }
     }
   },
@@ -6083,10 +6097,22 @@
             "uses": {
               "Modelica": "4.1.0"
             },
-            "version": "1.2.0-main"
+            "version": "1.0.0-main"
           }
         },
-        "sha": "7035af0c890d88f6d2ea414c9ecf7f84db5fbfe7"
+        "sha": "ae18dffd20c1de5976fc3fa04a27ba32d5a411a9"
+      },
+      "v1.2.1": {
+        "libs": {
+          "FluxTubesExtension": {
+            "path": "FluxTubesExtension",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.2.1"
+          }
+        },
+        "sha": "6a8afd02f455141528d447067f37d2ac37d185e0"
       }
     }
   },
