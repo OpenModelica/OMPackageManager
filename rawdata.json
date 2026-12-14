@@ -4785,13 +4785,12 @@
             "path": "EMOTH",
             "uses": {
               "Modelica": "4.1.0",
-              "ModelicaServices": "4.1.0",
               "VehicleInterfaces": "2.0.2"
             },
-            "version": "1.9.1-master"
+            "version": "2.0.0-master"
           }
         },
-        "sha": "13730b1e69e2df0c2a4397f6de19609c92f4e9f4"
+        "sha": "b253f593313cc49b58273429cbeb2b84a952ccc0"
       },
       "v.1.9.1": {
         "libs": {
@@ -4846,6 +4845,23 @@
           }
         },
         "sha": "651c8f7e5cda7b2bd7fe90a61ac3bb4227640b09"
+      },
+      "v2.0.0": {
+        "libs": {
+          "EMOTH": {
+            "convertFromVersion": [
+              "1.4.1",
+              "1.5.0"
+            ],
+            "path": "EMOTH",
+            "uses": {
+              "Modelica": "4.1.0",
+              "VehicleInterfaces": "2.0.2"
+            },
+            "version": "2.0.0"
+          }
+        },
+        "sha": "410cea61a747327355f4d642ff0f45b2c617520d"
       }
     }
   },
