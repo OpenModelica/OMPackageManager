@@ -906,10 +906,10 @@
             "uses": {
               "Modelica": "4.1.0"
             },
-            "version": "1.3.0-main"
+            "version": "1.0.0-main"
           }
         },
-        "sha": "2ce0072c2445662fc126fe8008b500ded2be2531"
+        "sha": "df26f56426491c6df58fe8ede9103d25d5ad10b0"
       },
       "v1.2.0": {
         "libs": {
@@ -934,6 +934,30 @@
           }
         },
         "sha": "b3ab4830c2fe835fd01bd30aeef9b4f79b57aa2c"
+      },
+      "v1.3.1": {
+        "libs": {
+          "BikeTrailer": {
+            "path": "BikeTrailer",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.3.1"
+          }
+        },
+        "sha": "6db4d7f064d091392a76cffca53c844b39268970"
+      },
+      "v1.3.2": {
+        "libs": {
+          "BikeTrailer": {
+            "path": "BikeTrailer",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.3.2"
+          }
+        },
+        "sha": "29697f1f7870f464f670192cc7bc817afe5bef55"
       }
     }
   },
@@ -11308,10 +11332,10 @@
             "uses": {
               "Modelica": "4.1.0"
             },
-            "version": "1.1.0-main"
+            "version": "1.0.0-main"
           }
         },
-        "sha": "426a4b8f1f9021cb10fd35df3c12f582e0039757"
+        "sha": "b7542d05cd886d69547df6a30f14816e913024dd"
       },
       "v1.0.1": {
         "libs": {
@@ -11324,6 +11348,18 @@
           }
         },
         "sha": "c0ddbbaa79707b76f22008b4c453d5cc3b36b1fe"
+      },
+      "v1.1.1": {
+        "libs": {
+          "PLL": {
+            "path": "PLL",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.1.1"
+          }
+        },
+        "sha": "d11f6993e88cd914341647c91141735cda32cefe"
       }
     }
   },

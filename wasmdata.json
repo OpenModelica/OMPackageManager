@@ -532,6 +532,10 @@
       }
     },
     "BikeTrailer": {
+      "1.0.0-main": {
+        "recipe": "471b655901f2a5ac",
+        "source": "df26f56426491c6df58fe8ede9103d25d5ad10b0"
+      },
       "1.2.0": {
         "recipe": "471b655901f2a5ac",
         "source": "58628b56840289f37ec5bde47608f4266baffa5d"
@@ -543,6 +547,14 @@
       "1.3.0-main": {
         "recipe": "471b655901f2a5ac",
         "source": "2ce0072c2445662fc126fe8008b500ded2be2531"
+      },
+      "1.3.1": {
+        "recipe": "471b655901f2a5ac",
+        "source": "6db4d7f064d091392a76cffca53c844b39268970"
+      },
+      "1.3.2": {
+        "recipe": "471b655901f2a5ac",
+        "source": "29697f1f7870f464f670192cc7bc817afe5bef55"
       }
     },
     "BioChem": {
@@ -8630,6 +8642,10 @@
       }
     },
     "PLL": {
+      "1.0.0-main": {
+        "recipe": "471b655901f2a5ac",
+        "source": "b7542d05cd886d69547df6a30f14816e913024dd"
+      },
       "1.0.1": {
         "recipe": "471b655901f2a5ac",
         "source": "c0ddbbaa79707b76f22008b4c453d5cc3b36b1fe"
@@ -8637,6 +8653,10 @@
       "1.1.0-main": {
         "recipe": "471b655901f2a5ac",
         "source": "426a4b8f1f9021cb10fd35df3c12f582e0039757"
+      },
+      "1.1.1": {
+        "recipe": "471b655901f2a5ac",
+        "source": "d11f6993e88cd914341647c91141735cda32cefe"
       }
     },
     "PNlib": {
