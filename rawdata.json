@@ -4791,7 +4791,7 @@
             "version": "1.9.1-master"
           }
         },
-        "sha": "b058a38531bee8a600ed2e282aee49a7eaf5485d"
+        "sha": "13730b1e69e2df0c2a4397f6de19609c92f4e9f4"
       },
       "v.1.9.1": {
         "libs": {
@@ -7459,10 +7459,10 @@
             "uses": {
               "Modelica": "4.1.0"
             },
-            "version": "2.3.0-main"
+            "version": "2.0.0-main"
           }
         },
-        "sha": "f3ecec61e43c78795fe9d0737d56c04b7f1f3c14"
+        "sha": "a44e68b9b9be0bd32523bf40e74217a554a2f305"
       },
       "v2.3.0": {
         "libs": {
@@ -7475,6 +7475,18 @@
           }
         },
         "sha": "34afdc6b811ed496391c667edac244a48cd2331a"
+      },
+      "v2.3.1": {
+        "libs": {
+          "MagLev": {
+            "path": "MagLev",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "2.3.1"
+          }
+        },
+        "sha": "455613e36603b18b05e124b2d690e35051e09da8"
       }
     }
   },
