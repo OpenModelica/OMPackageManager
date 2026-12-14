@@ -503,6 +503,10 @@
       "1.9.0": {
         "recipe": "471b655901f2a5ac",
         "source": "485efe8c9c0ac8d7e06edd146479f58564765d24"
+      },
+      "2.1.0-main": {
+        "recipe": "471b655901f2a5ac",
+        "source": "0565a99e9e38a5c52ce1ad09d9ae194cff77e1f4"
       }
     },
     "Battery": {
@@ -2215,6 +2219,12 @@
         "source": "c037b316b858fc14c9aeca8b257a1e42d8866ff6"
       }
     },
+    "DCDC": {
+      "1.0.0-main": {
+        "recipe": "471b655901f2a5ac",
+        "source": "4039a3d90040b5fd55d5615b43ccf4bfa89af27b"
+      }
+    },
     "DESLib": {
       "1.0.0": {
         "failed": [
@@ -2555,7 +2565,7 @@
         "generation": 1,
         "recipe": "471b655901f2a5ac",
         "sha256": "abfbc4c7a83c7af72886aaa5d6f45e8ba409aa42ebc1baaf61a508a7514eb350",
-        "source": "3e413945bb0d65921ab5ec751274341e6986f5ea",
+        "source": "9a6af1a07b61c9e5bf282098918c0585d45d3a19",
         "systemLibraries": [
           "libc"
         ],
@@ -2565,7 +2575,7 @@
         "generation": 1,
         "recipe": "471b655901f2a5ac",
         "sha256": "abfbc4c7a83c7af72886aaa5d6f45e8ba409aa42ebc1baaf61a508a7514eb350",
-        "source": "3e413945bb0d65921ab5ec751274341e6986f5ea",
+        "source": "9a6af1a07b61c9e5bf282098918c0585d45d3a19",
         "systemLibraries": [
           "libc"
         ],
@@ -3464,6 +3474,32 @@
       "1.2.0-main": {
         "recipe": "471b655901f2a5ac",
         "source": "7035af0c890d88f6d2ea414c9ecf7f84db5fbfe7"
+      }
+    },
+    "FosterCauer": {
+      "1.0.0": {
+        "recipe": "471b655901f2a5ac",
+        "source": "74790b9db047de448b39697abb8761badf81db7e"
+      },
+      "1.1.0": {
+        "recipe": "471b655901f2a5ac",
+        "source": "ed89e2fb9589bada1cf21bf3bc673ebf9f6fce2c"
+      },
+      "1.2.0": {
+        "recipe": "471b655901f2a5ac",
+        "source": "ca0acdd55a777bc1a25ada1d7898f7e53fc4f1ea"
+      },
+      "1.3.0": {
+        "recipe": "471b655901f2a5ac",
+        "source": "2e0fdebfa0365747c893bf96545aa916fd952d37"
+      },
+      "1.4.0": {
+        "recipe": "471b655901f2a5ac",
+        "source": "6b223b738af9abf1db892ede727ef4384787a9a2"
+      },
+      "1.4.0-main": {
+        "recipe": "471b655901f2a5ac",
+        "source": "6b223b738af9abf1db892ede727ef4384787a9a2"
       }
     },
     "FractionalOrder": {

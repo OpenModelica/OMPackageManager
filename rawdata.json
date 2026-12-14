@@ -768,6 +768,20 @@
   },
   "BLDC": {
     "refs": {
+      "main": {
+        "libs": {
+          "BLDC": {
+            "path": "BLDC",
+            "uses": {
+              "Complex": "4.1.0",
+              "Modelica": "4.1.0",
+              "ModelicaServices": "4.1.0"
+            },
+            "version": "2.1.0-main"
+          }
+        },
+        "sha": "0565a99e9e38a5c52ce1ad09d9ae194cff77e1f4"
+      },
       "v1.0.0": {
         "libs": {
           "BLDC": {
@@ -3836,6 +3850,22 @@
       }
     }
   },
+  "DCDC": {
+    "refs": {
+      "main": {
+        "libs": {
+          "DCDC": {
+            "path": "DCDC",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.0.0-main"
+          }
+        },
+        "sha": "4039a3d90040b5fd55d5615b43ccf4bfa89af27b"
+      }
+    }
+  },
   "DESLib": {
     "refs": {
       "v1.6.1": {
@@ -4159,7 +4189,7 @@
             "version": "2.0.0-master"
           }
         },
-        "sha": "3e413945bb0d65921ab5ec751274341e6986f5ea"
+        "sha": "9a6af1a07b61c9e5bf282098918c0585d45d3a19"
       },
       "nightly": {
         "libs": {
@@ -4471,7 +4501,7 @@
             "version": "2.0.0-Master"
           }
         },
-        "sha": "3e413945bb0d65921ab5ec751274341e6986f5ea"
+        "sha": "9a6af1a07b61c9e5bf282098918c0585d45d3a19"
       }
     }
   },
@@ -5915,6 +5945,82 @@
           }
         },
         "sha": "7035af0c890d88f6d2ea414c9ecf7f84db5fbfe7"
+      }
+    }
+  },
+  "FosterCauer": {
+    "refs": {
+      "1.1.0": {
+        "libs": {
+          "FosterCauer": {
+            "path": "FosterCauer",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.1.0"
+          }
+        },
+        "sha": "ed89e2fb9589bada1cf21bf3bc673ebf9f6fce2c"
+      },
+      "1.2.0": {
+        "libs": {
+          "FosterCauer": {
+            "path": "FosterCauer",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.2.0"
+          }
+        },
+        "sha": "ca0acdd55a777bc1a25ada1d7898f7e53fc4f1ea"
+      },
+      "1.3.0": {
+        "libs": {
+          "FosterCauer": {
+            "path": "FosterCauer",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.3.0"
+          }
+        },
+        "sha": "2e0fdebfa0365747c893bf96545aa916fd952d37"
+      },
+      "1.4.0": {
+        "libs": {
+          "FosterCauer": {
+            "path": "FosterCauer",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.4.0"
+          }
+        },
+        "sha": "6b223b738af9abf1db892ede727ef4384787a9a2"
+      },
+      "main": {
+        "libs": {
+          "FosterCauer": {
+            "path": "FosterCauer",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.4.0-main"
+          }
+        },
+        "sha": "6b223b738af9abf1db892ede727ef4384787a9a2"
+      },
+      "v1.0.0": {
+        "libs": {
+          "FosterCauer": {
+            "path": "FosterCauer",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.0.0"
+          }
+        },
+        "sha": "74790b9db047de448b39697abb8761badf81db7e"
       }
     }
   },
