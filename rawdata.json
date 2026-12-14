@@ -3874,7 +3874,19 @@
             "version": "1.0.0-main"
           }
         },
-        "sha": "4039a3d90040b5fd55d5615b43ccf4bfa89af27b"
+        "sha": "58747c4851e639fe854bb83a6ba1a38a2ee2cc6a"
+      },
+      "v1.0.0": {
+        "libs": {
+          "DCDC": {
+            "path": "DCDC",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.0.0"
+          }
+        },
+        "sha": "0e8a5b18ed51ac908da7265fb248808f5ccfd13a"
       }
     }
   },
@@ -6032,10 +6044,10 @@
             "uses": {
               "Modelica": "4.1.0"
             },
-            "version": "1.4.0-main"
+            "version": "1.4.1-main"
           }
         },
-        "sha": "6b223b738af9abf1db892ede727ef4384787a9a2"
+        "sha": "b2ab10c341b5321c7fb829421fc48d465cd9bb52"
       },
       "v1.0.0": {
         "libs": {
@@ -6048,6 +6060,18 @@
           }
         },
         "sha": "74790b9db047de448b39697abb8761badf81db7e"
+      },
+      "v1.4.1": {
+        "libs": {
+          "FosterCauer": {
+            "path": "FosterCauer",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.4.1"
+          }
+        },
+        "sha": "b2ab10c341b5321c7fb829421fc48d465cd9bb52"
       }
     }
   },

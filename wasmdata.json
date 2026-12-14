@@ -2228,9 +2228,13 @@
       }
     },
     "DCDC": {
+      "1.0.0": {
+        "recipe": "471b655901f2a5ac",
+        "source": "0e8a5b18ed51ac908da7265fb248808f5ccfd13a"
+      },
       "1.0.0-main": {
         "recipe": "471b655901f2a5ac",
-        "source": "4039a3d90040b5fd55d5615b43ccf4bfa89af27b"
+        "source": "58747c4851e639fe854bb83a6ba1a38a2ee2cc6a"
       }
     },
     "DESLib": {
@@ -3516,6 +3520,14 @@
       "1.4.0-main": {
         "recipe": "471b655901f2a5ac",
         "source": "6b223b738af9abf1db892ede727ef4384787a9a2"
+      },
+      "1.4.1": {
+        "recipe": "471b655901f2a5ac",
+        "source": "b2ab10c341b5321c7fb829421fc48d465cd9bb52"
+      },
+      "1.4.1-main": {
+        "recipe": "471b655901f2a5ac",
+        "source": "b2ab10c341b5321c7fb829421fc48d465cd9bb52"
       }
     },
     "FractionalOrder": {
