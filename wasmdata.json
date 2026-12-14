@@ -2016,9 +2016,17 @@
         "recipe": "471b655901f2a5ac",
         "source": "e9387f8c1e46de5396bb46bdb8924ef432fd6ead"
       },
+      "2.5.0": {
+        "recipe": "471b655901f2a5ac",
+        "source": "22c62281a3bc6e49231253dbb976fa7f87ec763b"
+      },
       "2.5.0-main": {
         "recipe": "471b655901f2a5ac",
         "source": "988ef7c7de4b84cb895ca86090acb7f1580c1351"
+      },
+      "2.6.0-dev": {
+        "recipe": "471b655901f2a5ac",
+        "source": "f536fb8b6c685ee99d305d42cc8359566284fa1b"
       }
     },
     "Chemical": {
@@ -2343,6 +2351,14 @@
       }
     },
     "DriveControl": {
+      "2.5.0": {
+        "recipe": "471b655901f2a5ac",
+        "source": "9acb7f10f9a5c2d0f9e4acd76bdbd03354dbcea3"
+      },
+      "2.6.0-dev": {
+        "recipe": "471b655901f2a5ac",
+        "source": "281fbdd89b553fcbaa48f6d3a28b3ca5c1792fcf"
+      },
       "4.1.0": {
         "recipe": "471b655901f2a5ac",
         "source": "002b4d85a6de77acd0c5de43e2e5827e01752edd"

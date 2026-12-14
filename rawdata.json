@@ -2818,10 +2818,10 @@
             "uses": {
               "Modelica": "4.1.0"
             },
-            "version": "2.5.0-main"
+            "version": "2.6.0-dev"
           }
         },
-        "sha": "988ef7c7de4b84cb895ca86090acb7f1580c1351"
+        "sha": "f536fb8b6c685ee99d305d42cc8359566284fa1b"
       },
       "v1.1.0": {
         "libs": {
@@ -3050,6 +3050,18 @@
           }
         },
         "sha": "e9387f8c1e46de5396bb46bdb8924ef432fd6ead"
+      },
+      "v2.5.0": {
+        "libs": {
+          "ChaoticCircuits": {
+            "path": "ChaoticCircuits",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "2.5.0"
+          }
+        },
+        "sha": "22c62281a3bc6e49231253dbb976fa7f87ec763b"
       }
     }
   },
@@ -4047,10 +4059,10 @@
             "uses": {
               "Modelica": "4.1.0"
             },
-            "version": "4.1.0-master"
+            "version": "2.6.0-dev"
           }
         },
-        "sha": "c2adbcf87c9d461677334a79fdf34c601bbc2519"
+        "sha": "281fbdd89b553fcbaa48f6d3a28b3ca5c1792fcf"
       },
       "v2.4.0": {
         "libs": {
@@ -4067,6 +4079,21 @@
           }
         },
         "sha": "002b4d85a6de77acd0c5de43e2e5827e01752edd"
+      },
+      "v2.5.0": {
+        "libs": {
+          "DriveControl": {
+            "path": "DriveControl",
+            "provides": [
+              "4.0.0"
+            ],
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "2.5.0"
+          }
+        },
+        "sha": "9acb7f10f9a5c2d0f9e4acd76bdbd03354dbcea3"
       }
     }
   },
