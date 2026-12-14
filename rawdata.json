@@ -768,6 +768,20 @@
   },
   "BLDC": {
     "refs": {
+      "main": {
+        "libs": {
+          "BLDC": {
+            "path": "BLDC",
+            "uses": {
+              "Complex": "4.1.0",
+              "Modelica": "4.1.0",
+              "ModelicaServices": "4.1.0"
+            },
+            "version": "2.1.0-main"
+          }
+        },
+        "sha": "0565a99e9e38a5c52ce1ad09d9ae194cff77e1f4"
+      },
       "v1.0.0": {
         "libs": {
           "BLDC": {
@@ -890,12 +904,12 @@
           "BikeTrailer": {
             "path": "BikeTrailer",
             "uses": {
-              "Modelica": "4.0.0"
+              "Modelica": "4.1.0"
             },
             "version": "1.3.0-main"
           }
         },
-        "sha": "04324ecf64203b828aad84b225d8d9d1f928a675"
+        "sha": "2ce0072c2445662fc126fe8008b500ded2be2531"
       },
       "v1.2.0": {
         "libs": {
@@ -1578,7 +1592,7 @@
             "version": "13.0.2-maint.13.x"
           }
         },
-        "sha": "c6bf63199bf30821d6fc6e7cd4d83407bfda8fb3"
+        "sha": "05b102f0640c624a3bd7c11400a004af92c615ef"
       },
       "maint.7.0.x": {
         "libs": {
@@ -1721,7 +1735,7 @@
             "version": "15.0.0-master"
           }
         },
-        "sha": "d5cdee89f411a18d55c226dc5716fb65b9a032e9"
+        "sha": "d18f28477470549111b04bb8b027785df8bb5c59"
       },
       "v1.4_build1": {
         "libs": {
@@ -2802,12 +2816,12 @@
           "ChaoticCircuits": {
             "path": "ChaoticCircuits",
             "uses": {
-              "Modelica": "4.0.0"
+              "Modelica": "4.1.0"
             },
             "version": "2.5.0-main"
           }
         },
-        "sha": "6c194fbb6d0785bb989eb306e905ce1319608e7f"
+        "sha": "988ef7c7de4b84cb895ca86090acb7f1580c1351"
       },
       "v1.1.0": {
         "libs": {
@@ -3836,6 +3850,22 @@
       }
     }
   },
+  "DCDC": {
+    "refs": {
+      "main": {
+        "libs": {
+          "DCDC": {
+            "path": "DCDC",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.0.0-main"
+          }
+        },
+        "sha": "4039a3d90040b5fd55d5615b43ccf4bfa89af27b"
+      }
+    }
+  },
   "DESLib": {
     "refs": {
       "v1.6.1": {
@@ -4015,13 +4045,12 @@
               "4.0.0"
             ],
             "uses": {
-              "Modelica": "4.1.0",
-              "ObsoleteModelica4": "4.1.0"
+              "Modelica": "4.1.0"
             },
             "version": "4.1.0-master"
           }
         },
-        "sha": "002b4d85a6de77acd0c5de43e2e5827e01752edd"
+        "sha": "c2adbcf87c9d461677334a79fdf34c601bbc2519"
       },
       "v2.4.0": {
         "libs": {
@@ -4160,7 +4189,7 @@
             "version": "2.0.0-master"
           }
         },
-        "sha": "3e413945bb0d65921ab5ec751274341e6986f5ea"
+        "sha": "9a6af1a07b61c9e5bf282098918c0585d45d3a19"
       },
       "nightly": {
         "libs": {
@@ -4472,7 +4501,7 @@
             "version": "2.0.0-Master"
           }
         },
-        "sha": "3e413945bb0d65921ab5ec751274341e6986f5ea"
+        "sha": "9a6af1a07b61c9e5bf282098918c0585d45d3a19"
       }
     }
   },
@@ -4641,14 +4670,14 @@
             ],
             "path": "EMOTH",
             "uses": {
-              "Modelica": "4.0.0",
-              "ModelicaServices": "4.0.0",
-              "VehicleInterfaces": "2.0.1"
+              "Modelica": "4.1.0",
+              "ModelicaServices": "4.1.0",
+              "VehicleInterfaces": "2.0.2"
             },
             "version": "1.9.1-master"
           }
         },
-        "sha": "1beb919f0c3d353902854cc20c83ab664d5a8c35"
+        "sha": "b058a38531bee8a600ed2e282aee49a7eaf5485d"
       },
       "v.1.9.1": {
         "libs": {
@@ -5910,12 +5939,88 @@
           "FluxTubesExtension": {
             "path": "FluxTubesExtension",
             "uses": {
-              "Modelica": "4.0.0"
+              "Modelica": "4.1.0"
             },
             "version": "1.2.0-main"
           }
         },
-        "sha": "ce5d772efe327fca1b004db39a5b548e8ba8c7bc"
+        "sha": "7035af0c890d88f6d2ea414c9ecf7f84db5fbfe7"
+      }
+    }
+  },
+  "FosterCauer": {
+    "refs": {
+      "1.1.0": {
+        "libs": {
+          "FosterCauer": {
+            "path": "FosterCauer",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.1.0"
+          }
+        },
+        "sha": "ed89e2fb9589bada1cf21bf3bc673ebf9f6fce2c"
+      },
+      "1.2.0": {
+        "libs": {
+          "FosterCauer": {
+            "path": "FosterCauer",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.2.0"
+          }
+        },
+        "sha": "ca0acdd55a777bc1a25ada1d7898f7e53fc4f1ea"
+      },
+      "1.3.0": {
+        "libs": {
+          "FosterCauer": {
+            "path": "FosterCauer",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.3.0"
+          }
+        },
+        "sha": "2e0fdebfa0365747c893bf96545aa916fd952d37"
+      },
+      "1.4.0": {
+        "libs": {
+          "FosterCauer": {
+            "path": "FosterCauer",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.4.0"
+          }
+        },
+        "sha": "6b223b738af9abf1db892ede727ef4384787a9a2"
+      },
+      "main": {
+        "libs": {
+          "FosterCauer": {
+            "path": "FosterCauer",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.4.0-main"
+          }
+        },
+        "sha": "6b223b738af9abf1db892ede727ef4384787a9a2"
+      },
+      "v1.0.0": {
+        "libs": {
+          "FosterCauer": {
+            "path": "FosterCauer",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.0.0"
+          }
+        },
+        "sha": "74790b9db047de448b39697abb8761badf81db7e"
       }
     }
   },
@@ -7202,12 +7307,12 @@
           "MagLev": {
             "path": "MagLev",
             "uses": {
-              "Modelica": "4.0.0"
+              "Modelica": "4.1.0"
             },
             "version": "2.3.0-main"
           }
         },
-        "sha": "34afdc6b811ed496391c667edac244a48cd2331a"
+        "sha": "f3ecec61e43c78795fe9d0737d56c04b7f1f3c14"
       },
       "v2.3.0": {
         "libs": {
@@ -11063,12 +11168,12 @@
           "PLL": {
             "path": "PLL",
             "uses": {
-              "Modelica": "4.0.0"
+              "Modelica": "4.1.0"
             },
             "version": "1.1.0-main"
           }
         },
-        "sha": "2fa5675702292534d177df082e5f6f23468c99c7"
+        "sha": "426a4b8f1f9021cb10fd35df3c12f582e0039757"
       },
       "v1.0.1": {
         "libs": {
