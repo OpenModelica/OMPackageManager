@@ -4801,10 +4801,10 @@
               "Modelica": "4.1.0",
               "VehicleInterfaces": "2.0.2"
             },
-            "version": "2.0.0-master"
+            "version": "2.1.0-dev"
           }
         },
-        "sha": "b253f593313cc49b58273429cbeb2b84a952ccc0"
+        "sha": "649c060a9f472b3a37bbec4fb827905ff7f8cd35"
       },
       "v.1.9.1": {
         "libs": {

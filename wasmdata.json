@@ -2770,6 +2770,10 @@
       "2.0.0-master": {
         "recipe": "471b655901f2a5ac",
         "source": "b253f593313cc49b58273429cbeb2b84a952ccc0"
+      },
+      "2.1.0-dev": {
+        "recipe": "471b655901f2a5ac",
+        "source": "649c060a9f472b3a37bbec4fb827905ff7f8cd35"
       }
     },
     "ElectricBraking": {
