@@ -354,12 +354,12 @@
         ],
         "generation": 1,
         "recipe": "471b655901f2a5ac",
-        "sha256": "6e669c5ae80f68547afcce2da0b5098b656df2a9a58710b7ab5695ba0503f79b",
-        "source": "95609deec799e01eacdc4a6ba1c8b05413be08fe",
+        "sha256": "8576ea48a71e4a43e6c9128f35bab3eb9de86bf077a58225dbe1d1e93ed827a1",
+        "source": "0fdffa74dd9356752b712e3082fbe22a996881c2",
         "systemLibraries": [
           "libc"
         ],
-        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/AixLib-wasm32-wasip1-7a5fa5c71ebfa2d2.zip"
+        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/AixLib-wasm32-wasip1-5759a7e3345957dd.zip"
       }
     },
     "AlgebraTestSuite": {
@@ -3949,8 +3949,8 @@
         ],
         "generation": 1,
         "recipe": "471b655901f2a5ac",
-        "sha256": "886b826007f8ba600e1badc81e31e19ac11470e0da5a33a5322bad836991c3aa",
-        "source": "64f75005aa537fe0a221ea6d8c9e700dc79d1fb2",
+        "sha256": "488d94b5e74347a185c769ab0563950c816f5b82a6f33af6470ecc1982941f7d",
+        "source": "5e23005ef180e4938e94a3e52d52f2a072e71b45",
         "systemLibraries": [
           "libc"
         ],
