@@ -1924,7 +1924,7 @@
     "CRML": {
       "1.0.0-main": {
         "recipe": "471b655901f2a5ac",
-        "source": "c89c839eff83bcb2fe77da0ca804b0e953e81e5f"
+        "source": "5b961e7c319706470a02170aacedfeb1fd14f8d7"
       },
       "main": {
         "recipe": "471b655901f2a5ac",
@@ -1938,7 +1938,7 @@
     "CRML_test": {
       "1.0.0-main": {
         "recipe": "471b655901f2a5ac",
-        "source": "c89c839eff83bcb2fe77da0ca804b0e953e81e5f"
+        "source": "5b961e7c319706470a02170aacedfeb1fd14f8d7"
       },
       "main": {
         "recipe": "471b655901f2a5ac",
@@ -1952,7 +1952,7 @@
     "CRMLtoModelica": {
       "main": {
         "recipe": "471b655901f2a5ac",
-        "source": "c89c839eff83bcb2fe77da0ca804b0e953e81e5f"
+        "source": "5b961e7c319706470a02170aacedfeb1fd14f8d7"
       },
       "web-1.0.0": {
         "recipe": "471b655901f2a5ac",
