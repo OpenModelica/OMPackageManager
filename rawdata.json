@@ -4317,7 +4317,7 @@
             "version": "2.0.0-master"
           }
         },
-        "sha": "606989df320ab2cc7262f744035bca201c79775e"
+        "sha": "69254d7350a9bd6703ea2105688deb9ec246ac6c"
       },
       "nightly": {
         "libs": {
@@ -4629,7 +4629,7 @@
             "version": "2.0.0-Master"
           }
         },
-        "sha": "606989df320ab2cc7262f744035bca201c79775e"
+        "sha": "69254d7350a9bd6703ea2105688deb9ec246ac6c"
       }
     }
   },
