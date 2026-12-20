@@ -4145,10 +4145,10 @@
             "uses": {
               "Modelica": "4.1.0"
             },
-            "version": "2.0.0-master"
+            "version": "3.0.0-master"
           }
         },
-        "sha": "d64b546ef4b0a2f0ea1e0e998e78dbe8b45a7b27"
+        "sha": "aea1111c1d8ca03c1b658b9365016432973a8161"
       },
       "v2.4.0": {
         "libs": {
@@ -4195,6 +4195,21 @@
           }
         },
         "sha": "9036a014c0cc629869dfc67977f58752388e95dd"
+      },
+      "v3.0.0": {
+        "libs": {
+          "DriveControl": {
+            "path": "DriveControl",
+            "provides": [
+              "4.0.0"
+            ],
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "3.0.0"
+          }
+        },
+        "sha": "aea1111c1d8ca03c1b658b9365016432973a8161"
       }
     }
   },
