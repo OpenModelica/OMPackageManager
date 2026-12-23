@@ -354,12 +354,12 @@
         ],
         "generation": 1,
         "recipe": "471b655901f2a5ac",
-        "sha256": "6e669c5ae80f68547afcce2da0b5098b656df2a9a58710b7ab5695ba0503f79b",
-        "source": "95609deec799e01eacdc4a6ba1c8b05413be08fe",
+        "sha256": "8576ea48a71e4a43e6c9128f35bab3eb9de86bf077a58225dbe1d1e93ed827a1",
+        "source": "0fdffa74dd9356752b712e3082fbe22a996881c2",
         "systemLibraries": [
           "libc"
         ],
-        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/AixLib-wasm32-wasip1-7a5fa5c71ebfa2d2.zip"
+        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/AixLib-wasm32-wasip1-5759a7e3345957dd.zip"
       }
     },
     "AlgebraTestSuite": {
@@ -504,9 +504,17 @@
         "recipe": "471b655901f2a5ac",
         "source": "485efe8c9c0ac8d7e06edd146479f58564765d24"
       },
+      "2.0.0-main": {
+        "recipe": "471b655901f2a5ac",
+        "source": "2dc8bffc0e1e5be14290bd74a00474ad9c617422"
+      },
       "2.1.0-main": {
         "recipe": "471b655901f2a5ac",
         "source": "0565a99e9e38a5c52ce1ad09d9ae194cff77e1f4"
+      },
+      "2.1.1": {
+        "recipe": "471b655901f2a5ac",
+        "source": "7f30ea4f4e52bbccae5b9a43850d298cecaf86d5"
       }
     },
     "Battery": {
@@ -532,6 +540,10 @@
       }
     },
     "BikeTrailer": {
+      "1.0.0-main": {
+        "recipe": "471b655901f2a5ac",
+        "source": "2672a2e42346022904173db114c11cf2a47debd3"
+      },
       "1.2.0": {
         "recipe": "471b655901f2a5ac",
         "source": "58628b56840289f37ec5bde47608f4266baffa5d"
@@ -543,6 +555,14 @@
       "1.3.0-main": {
         "recipe": "471b655901f2a5ac",
         "source": "2ce0072c2445662fc126fe8008b500ded2be2531"
+      },
+      "1.3.1": {
+        "recipe": "471b655901f2a5ac",
+        "source": "6db4d7f064d091392a76cffca53c844b39268970"
+      },
+      "1.3.2": {
+        "recipe": "471b655901f2a5ac",
+        "source": "29697f1f7870f464f670192cc7bc817afe5bef55"
       }
     },
     "BioChem": {
@@ -911,13 +931,13 @@
         ],
         "generation": 1,
         "recipe": "95e5faa2565ca1b8",
-        "sha256": "8775bb12b86fd695ed16a5617ab39fa456a5b1207e58c5a128fad787210b92db",
-        "source": "d3b98f520a375ecf40a4cfbd3405412401e569ee",
+        "sha256": "a17836ac88df58c45f7ababd20136c2695bb8d9fd7370062a2139f3404b3a23d",
+        "source": "c7c5e63377bd00554cecd81a4c6bc049e45a3279",
         "systemLibraries": [
           "cpython",
           "libc"
         ],
-        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/Buildings-wasm32-wasip1-ded7c65e6aa52b07.zip"
+        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/Buildings-wasm32-wasip1-175c5c1377aee67d.zip"
       },
       "11.0.0": {
         "failed": [
@@ -1029,8 +1049,8 @@
         ],
         "generation": 1,
         "recipe": "95e5faa2565ca1b8",
-        "sha256": "813ac073b793b969b2c8d8f4a2a64b0728a6ef6cc459c798defc668072614a8f",
-        "source": "f0f91e1e1e2b686381ca6c1bfea515e48a150743",
+        "sha256": "e73711d8eeedcbc5c74cdbae66214e57418ff376f4857e7116a6b64a9aed1683",
+        "source": "88b6f9c947da35e7e33b779e9595a2b8b546ab64",
         "systemLibraries": [
           "cpython",
           "libc"
@@ -1175,8 +1195,8 @@
         ],
         "generation": 1,
         "recipe": "95e5faa2565ca1b8",
-        "sha256": "66d75db9ddd4eaa8db5d6c43a60205aa0458e7384c21e750d963caef905fea4c",
-        "source": "8a394dc72216f9746c65ff029eac93f5de695fe0",
+        "sha256": "bd6959fb0707966695439e8818ba2e7fd1bbf994b072853a7a3d4fd78d114e07",
+        "source": "3fe732051964b4112f9aa6db89eb0dde239e8091",
         "systemLibraries": [
           "cpython",
           "libc"
@@ -1227,8 +1247,8 @@
         ],
         "generation": 1,
         "recipe": "95e5faa2565ca1b8",
-        "sha256": "f11aa42a64e655622f5c79db487e8cddbe2560d57f0b4eec52fc4c7751919474",
-        "source": "05b102f0640c624a3bd7c11400a004af92c615ef",
+        "sha256": "c2eaad0f404eaa4fdd6376b610545fff675398b313135578531ea7ddb49b4445",
+        "source": "4d2aeb088d9dff3c277d28bf7d377d5c18c05169",
         "systemLibraries": [
           "libc"
         ],
@@ -1295,8 +1315,8 @@
         ],
         "generation": 1,
         "recipe": "95e5faa2565ca1b8",
-        "sha256": "08e7bf10b13f0cefe812bc0617360f98c1b61190cfe5933537734c1bc9a7e932",
-        "source": "d18f28477470549111b04bb8b027785df8bb5c59",
+        "sha256": "c2eaad0f404eaa4fdd6376b610545fff675398b313135578531ea7ddb49b4445",
+        "source": "81ad0aa9abca767cdcee5b40d6554b9f3baf5609",
         "systemLibraries": [
           "libc"
         ],
@@ -1904,7 +1924,7 @@
     "CRML": {
       "1.0.0-main": {
         "recipe": "471b655901f2a5ac",
-        "source": "c89c839eff83bcb2fe77da0ca804b0e953e81e5f"
+        "source": "5b961e7c319706470a02170aacedfeb1fd14f8d7"
       },
       "main": {
         "recipe": "471b655901f2a5ac",
@@ -1918,7 +1938,7 @@
     "CRML_test": {
       "1.0.0-main": {
         "recipe": "471b655901f2a5ac",
-        "source": "c89c839eff83bcb2fe77da0ca804b0e953e81e5f"
+        "source": "5b961e7c319706470a02170aacedfeb1fd14f8d7"
       },
       "main": {
         "recipe": "471b655901f2a5ac",
@@ -1932,7 +1952,7 @@
     "CRMLtoModelica": {
       "main": {
         "recipe": "471b655901f2a5ac",
-        "source": "c89c839eff83bcb2fe77da0ca804b0e953e81e5f"
+        "source": "5b961e7c319706470a02170aacedfeb1fd14f8d7"
       },
       "web-1.0.0": {
         "recipe": "471b655901f2a5ac",
@@ -1988,6 +2008,10 @@
         "recipe": "471b655901f2a5ac",
         "source": "188b30b773c5f76c26cac1fc885cb6aa362dedc0"
       },
+      "2.0.0-main": {
+        "recipe": "471b655901f2a5ac",
+        "source": "261a965d73ef4b8777dcaa96100d05f37b339670"
+      },
       "2.1.0": {
         "recipe": "471b655901f2a5ac",
         "source": "17c7ee110c6bdaa4a6816725e380e41dc5f0bd0a"
@@ -2016,9 +2040,25 @@
         "recipe": "471b655901f2a5ac",
         "source": "e9387f8c1e46de5396bb46bdb8924ef432fd6ead"
       },
+      "2.5.0": {
+        "recipe": "471b655901f2a5ac",
+        "source": "22c62281a3bc6e49231253dbb976fa7f87ec763b"
+      },
       "2.5.0-main": {
         "recipe": "471b655901f2a5ac",
         "source": "988ef7c7de4b84cb895ca86090acb7f1580c1351"
+      },
+      "2.5.1": {
+        "recipe": "471b655901f2a5ac",
+        "source": "5b024e1ca03776dfb8e88fdb1e142147637959eb"
+      },
+      "2.5.2": {
+        "recipe": "471b655901f2a5ac",
+        "source": "cc0300810f817316db81b9bd07edcfc87552da7f"
+      },
+      "2.6.0-dev": {
+        "recipe": "471b655901f2a5ac",
+        "source": "f536fb8b6c685ee99d305d42cc8359566284fa1b"
       }
     },
     "Chemical": {
@@ -2216,13 +2256,21 @@
       },
       "0.3.0-main": {
         "recipe": "471b655901f2a5ac",
-        "source": "c037b316b858fc14c9aeca8b257a1e42d8866ff6"
+        "source": "132b13858c15042241947ead657a481ee9641408"
       }
     },
     "DCDC": {
+      "1.0.0": {
+        "recipe": "471b655901f2a5ac",
+        "source": "0e8a5b18ed51ac908da7265fb248808f5ccfd13a"
+      },
       "1.0.0-main": {
         "recipe": "471b655901f2a5ac",
-        "source": "4039a3d90040b5fd55d5615b43ccf4bfa89af27b"
+        "source": "00343c1b16975dd8998b133f2b6086112fe37947"
+      },
+      "1.0.1": {
+        "recipe": "471b655901f2a5ac",
+        "source": "490ac6f1103e5a8fa89e6a29f568afaf7d243ec0"
       }
     },
     "DESLib": {
@@ -2343,6 +2391,30 @@
       }
     },
     "DriveControl": {
+      "2.0.0-master": {
+        "recipe": "471b655901f2a5ac",
+        "source": "d64b546ef4b0a2f0ea1e0e998e78dbe8b45a7b27"
+      },
+      "2.5.0": {
+        "recipe": "471b655901f2a5ac",
+        "source": "9acb7f10f9a5c2d0f9e4acd76bdbd03354dbcea3"
+      },
+      "2.5.1": {
+        "recipe": "471b655901f2a5ac",
+        "source": "9036a014c0cc629869dfc67977f58752388e95dd"
+      },
+      "2.6.0-dev": {
+        "recipe": "471b655901f2a5ac",
+        "source": "281fbdd89b553fcbaa48f6d3a28b3ca5c1792fcf"
+      },
+      "3.0.0": {
+        "recipe": "471b655901f2a5ac",
+        "source": "aea1111c1d8ca03c1b658b9365016432973a8161"
+      },
+      "3.0.0-master": {
+        "recipe": "471b655901f2a5ac",
+        "source": "aea1111c1d8ca03c1b658b9365016432973a8161"
+      },
       "4.1.0": {
         "recipe": "471b655901f2a5ac",
         "source": "002b4d85a6de77acd0c5de43e2e5827e01752edd"
@@ -2565,7 +2637,7 @@
         "generation": 1,
         "recipe": "471b655901f2a5ac",
         "sha256": "abfbc4c7a83c7af72886aaa5d6f45e8ba409aa42ebc1baaf61a508a7514eb350",
-        "source": "9a6af1a07b61c9e5bf282098918c0585d45d3a19",
+        "source": "ee3e8412b7461501acd8d2d937f81eedb29e917b",
         "systemLibraries": [
           "libc"
         ],
@@ -2575,7 +2647,7 @@
         "generation": 1,
         "recipe": "471b655901f2a5ac",
         "sha256": "abfbc4c7a83c7af72886aaa5d6f45e8ba409aa42ebc1baaf61a508a7514eb350",
-        "source": "9a6af1a07b61c9e5bf282098918c0585d45d3a19",
+        "source": "ee3e8412b7461501acd8d2d937f81eedb29e917b",
         "systemLibraries": [
           "libc"
         ],
@@ -2585,7 +2657,7 @@
         "generation": 1,
         "recipe": "471b655901f2a5ac",
         "sha256": "abfbc4c7a83c7af72886aaa5d6f45e8ba409aa42ebc1baaf61a508a7514eb350",
-        "source": "3e413945bb0d65921ab5ec751274341e6986f5ea",
+        "source": "ee3e8412b7461501acd8d2d937f81eedb29e917b",
         "systemLibraries": [
           "libc"
         ],
@@ -2697,7 +2769,19 @@
       },
       "1.9.1-master": {
         "recipe": "471b655901f2a5ac",
-        "source": "b058a38531bee8a600ed2e282aee49a7eaf5485d"
+        "source": "13730b1e69e2df0c2a4397f6de19609c92f4e9f4"
+      },
+      "2.0.0": {
+        "recipe": "471b655901f2a5ac",
+        "source": "410cea61a747327355f4d642ff0f45b2c617520d"
+      },
+      "2.0.0-master": {
+        "recipe": "471b655901f2a5ac",
+        "source": "b253f593313cc49b58273429cbeb2b84a952ccc0"
+      },
+      "2.1.0-dev": {
+        "recipe": "471b655901f2a5ac",
+        "source": "fc22ed8cd0a01158dfee38008d4db8137e07b0fe"
       }
     },
     "ElectricBraking": {
@@ -2707,7 +2791,11 @@
       },
       "1.0.0-main": {
         "recipe": "471b655901f2a5ac",
-        "source": "4e5614e9f51d37c3efe071dcb65bb71608f9c988"
+        "source": "4d6d49ad5bbff2ab642354a0ad8c7d78b60c0a51"
+      },
+      "1.0.1": {
+        "recipe": "471b655901f2a5ac",
+        "source": "f86967da555eb5b731225eb2a9ed190e9cbf6bf3"
       }
     },
     "ElectricalEnergyStorage": {
@@ -3471,15 +3559,27 @@
       }
     },
     "FluxTubesExtension": {
+      "1.0.0-main": {
+        "recipe": "471b655901f2a5ac",
+        "source": "ae18dffd20c1de5976fc3fa04a27ba32d5a411a9"
+      },
       "1.2.0-main": {
         "recipe": "471b655901f2a5ac",
         "source": "7035af0c890d88f6d2ea414c9ecf7f84db5fbfe7"
+      },
+      "1.2.1": {
+        "recipe": "471b655901f2a5ac",
+        "source": "6a8afd02f455141528d447067f37d2ac37d185e0"
       }
     },
     "FosterCauer": {
       "1.0.0": {
         "recipe": "471b655901f2a5ac",
         "source": "74790b9db047de448b39697abb8761badf81db7e"
+      },
+      "1.0.0-main": {
+        "recipe": "471b655901f2a5ac",
+        "source": "e026f999e9eced05506974c942aeaec976b351ec"
       },
       "1.1.0": {
         "recipe": "471b655901f2a5ac",
@@ -3500,6 +3600,18 @@
       "1.4.0-main": {
         "recipe": "471b655901f2a5ac",
         "source": "6b223b738af9abf1db892ede727ef4384787a9a2"
+      },
+      "1.4.1": {
+        "recipe": "471b655901f2a5ac",
+        "source": "b2ab10c341b5321c7fb829421fc48d465cd9bb52"
+      },
+      "1.4.1-main": {
+        "recipe": "471b655901f2a5ac",
+        "source": "b2ab10c341b5321c7fb829421fc48d465cd9bb52"
+      },
+      "1.4.2": {
+        "recipe": "471b655901f2a5ac",
+        "source": "02c6f557f3bb1c28e82582d9266264d91fd448c8"
       }
     },
     "FractionalOrder": {
@@ -3685,7 +3797,7 @@
       },
       "3.0.0-main": {
         "recipe": "471b655901f2a5ac",
-        "source": "4ad2259b367be02de2dee92eccf9fa84017f6849"
+        "source": "d15f9df97aad4222f3264c16fd1d914104f0357f"
       }
     },
     "IBPSA": {
@@ -3707,7 +3819,7 @@
         "generation": 1,
         "recipe": "471b655901f2a5ac",
         "sha256": "648854ed836474e6225f8ab5075bf0937e8da557f90f091969d4d1d14e9493a8",
-        "source": "ad8f41b362f6415f29ab9b8ee903f32014b6a7ed",
+        "source": "2384e633f04a7af19c8ce6fe5a941ba9cefedf97",
         "systemLibraries": [
           "libc"
         ],
@@ -3845,8 +3957,8 @@
         ],
         "generation": 1,
         "recipe": "471b655901f2a5ac",
-        "sha256": "886b826007f8ba600e1badc81e31e19ac11470e0da5a33a5322bad836991c3aa",
-        "source": "64f75005aa537fe0a221ea6d8c9e700dc79d1fb2",
+        "sha256": "488d94b5e74347a185c769ab0563950c816f5b82a6f33af6470ecc1982941f7d",
+        "source": "5e23005ef180e4938e94a3e52d52f2a072e71b45",
         "systemLibraries": [
           "libc"
         ],
@@ -4190,6 +4302,10 @@
       }
     },
     "MagLev": {
+      "2.0.0-main": {
+        "recipe": "471b655901f2a5ac",
+        "source": "a44e68b9b9be0bd32523bf40e74217a554a2f305"
+      },
       "2.3.0": {
         "recipe": "471b655901f2a5ac",
         "source": "34afdc6b811ed496391c667edac244a48cd2331a"
@@ -4197,6 +4313,10 @@
       "2.3.0-main": {
         "recipe": "471b655901f2a5ac",
         "source": "f3ecec61e43c78795fe9d0737d56c04b7f1f3c14"
+      },
+      "2.3.1": {
+        "recipe": "471b655901f2a5ac",
+        "source": "455613e36603b18b05e124b2d690e35051e09da8"
       }
     },
     "ManualTracking": {
@@ -7826,8 +7946,8 @@
         ],
         "generation": 1,
         "recipe": "471b655901f2a5ac",
-        "sha256": "ef5c1bfaf974b7e76d984fe759f03e65be53be9aff91be84fe9e5e5bebbb2f47",
-        "source": "6037fd93e75844dcfc7913e555def45c764311cf",
+        "sha256": "a7245e6c1b4216cf1bffb2f423dbe33c8e115d01fb869094c33739ceaaa51641",
+        "source": "09b0822a430ea1a7d07f71aa832c3c68cf6a268d",
         "systemLibraries": [
           "libc"
         ],
@@ -8282,9 +8402,13 @@
         "recipe": "471b655901f2a5ac",
         "source": "a301823dd5c5b38e5d8de3acd0165a8920e80cec"
       },
+      "1.2.8": {
+        "recipe": "471b655901f2a5ac",
+        "source": "c3f04e2ddb5e42a56c8cd0887ece7e4abe578ba8"
+      },
       "main": {
         "recipe": "471b655901f2a5ac",
-        "source": "613e63846f17d16768bd6440719a1f2f07ea0688"
+        "source": "22f091cbd0ba9a39d35486ead09ec073ec2af42f"
       }
     },
     "ObjectStab": {
@@ -8494,7 +8618,7 @@
       },
       "3.2.0-dev": {
         "recipe": "471b655901f2a5ac",
-        "source": "1ae6ec995163de15430bf84f41abfb386ff02711"
+        "source": "d8b341e6291a3a316aa99d7f281079add25045f9"
       }
     },
     "OpenIWPI": {
@@ -8562,6 +8686,10 @@
       }
     },
     "PLL": {
+      "1.0.0-main": {
+        "recipe": "471b655901f2a5ac",
+        "source": "b7542d05cd886d69547df6a30f14816e913024dd"
+      },
       "1.0.1": {
         "recipe": "471b655901f2a5ac",
         "source": "c0ddbbaa79707b76f22008b4c453d5cc3b36b1fe"
@@ -8569,6 +8697,10 @@
       "1.1.0-main": {
         "recipe": "471b655901f2a5ac",
         "source": "426a4b8f1f9021cb10fd35df3c12f582e0039757"
+      },
+      "1.1.1": {
+        "recipe": "471b655901f2a5ac",
+        "source": "d11f6993e88cd914341647c91141735cda32cefe"
       }
     },
     "PNlib": {
