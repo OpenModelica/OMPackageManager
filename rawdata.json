@@ -1228,14 +1228,18 @@
       "master": {
         "libs": {
           "BuildSysPro": {
+            "convertFromVersion": [
+              "3.7.0"
+            ],
             "path": "BuildSysPro",
             "uses": {
+              "Complex": "4.0.0",
               "Modelica": "4.0.0"
             },
-            "version": "3.7.0-master"
+            "version": "4.0.0-master"
           }
         },
-        "sha": "7d30fb7b35c996f1946023dfc303601542102978"
+        "sha": "4894ce420c062faf755d3ea4f537ae8c9e56cb80"
       },
       "v2.0.0": {
         "libs": {
@@ -1388,6 +1392,22 @@
           }
         },
         "sha": "7e8198a827d69e7127828bb09b07262ebcb621c9"
+      },
+      "v4.0.0": {
+        "libs": {
+          "BuildSysPro": {
+            "convertFromVersion": [
+              "3.7.0"
+            ],
+            "path": "BuildSysPro",
+            "uses": {
+              "Complex": "4.0.0",
+              "Modelica": "4.0.0"
+            },
+            "version": "4.0.0"
+          }
+        },
+        "sha": "cb71191ec69aa20d1ca0eadc56295d2660e94a7d"
       }
     }
   },

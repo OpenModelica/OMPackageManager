@@ -742,6 +742,26 @@
         ],
         "recipe": "471b655901f2a5ac",
         "source": "7d30fb7b35c996f1946023dfc303601542102978"
+      },
+      "4.0.0": {
+        "generation": 1,
+        "recipe": "471b655901f2a5ac",
+        "sha256": "808861cdde9ae29eabb43bce2cd94400cddee7686024f03626a9e2446b471665",
+        "source": "cb71191ec69aa20d1ca0eadc56295d2660e94a7d",
+        "systemLibraries": [
+          "libc"
+        ],
+        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/BuildSysPro-wasm32-wasip1-8fa30e09162ce14d.zip"
+      },
+      "4.0.0-master": {
+        "generation": 1,
+        "recipe": "471b655901f2a5ac",
+        "sha256": "808861cdde9ae29eabb43bce2cd94400cddee7686024f03626a9e2446b471665",
+        "source": "4894ce420c062faf755d3ea4f537ae8c9e56cb80",
+        "systemLibraries": [
+          "libc"
+        ],
+        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/BuildSysPro-wasm32-wasip1-8fa30e09162ce14d.zip"
       }
     },
     "BuildingControlLib": {
