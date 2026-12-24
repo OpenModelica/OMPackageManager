@@ -2435,6 +2435,10 @@
         "recipe": "471b655901f2a5ac",
         "source": "d4a83bfcd11b4c51469c253252e5c13cf5219823"
       },
+      "3.1.0-master": {
+        "recipe": "471b655901f2a5ac",
+        "source": "f07000d1b62f91b11f9b3e1a375306ded3dcc4fe"
+      },
       "4.1.0": {
         "recipe": "471b655901f2a5ac",
         "source": "002b4d85a6de77acd0c5de43e2e5827e01752edd"
