@@ -4167,22 +4167,6 @@
         },
         "sha": "f59b057bd46aa15bbbdbf59566e164a052d22374"
       },
-      "v2.4.0": {
-        "libs": {
-          "DriveControl": {
-            "path": "DriveControl",
-            "provides": [
-              "4.0.0"
-            ],
-            "uses": {
-              "Modelica": "4.1.0",
-              "ObsoleteModelica4": "4.1.0"
-            },
-            "version": "4.1.0"
-          }
-        },
-        "sha": "002b4d85a6de77acd0c5de43e2e5827e01752edd"
-      },
       "v2.5.0": {
         "libs": {
           "DriveControl": {
