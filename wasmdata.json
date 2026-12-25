@@ -2433,7 +2433,11 @@
       },
       "3.0.0-master": {
         "recipe": "471b655901f2a5ac",
-        "source": "d4a83bfcd11b4c51469c253252e5c13cf5219823"
+        "source": "f59b057bd46aa15bbbdbf59566e164a052d22374"
+      },
+      "3.1.0": {
+        "recipe": "471b655901f2a5ac",
+        "source": "a406fd29d5763166abb02f904d997afa7c13583e"
       },
       "3.1.0-master": {
         "recipe": "471b655901f2a5ac",
