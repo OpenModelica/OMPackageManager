@@ -4159,16 +4159,13 @@
         "libs": {
           "DriveControl": {
             "path": "DriveControl",
-            "provides": [
-              "4.0.0"
-            ],
             "uses": {
               "Modelica": "4.1.0"
             },
             "version": "3.1.0-master"
           }
         },
-        "sha": "3a6de23ca703a73c38c76cb746e77d6413ab6d9b"
+        "sha": "1306057890917c5e161c5e2c2aa465deae3448a0"
       },
       "v2.4.0": {
         "libs": {
