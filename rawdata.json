@@ -780,7 +780,7 @@
             "version": "2.0.0-main"
           }
         },
-        "sha": "2dc8bffc0e1e5be14290bd74a00474ad9c617422"
+        "sha": "23d91ab24d89331ecac72766abf6bdfb37a8347f"
       },
       "v1.0.0": {
         "libs": {
@@ -923,7 +923,7 @@
             "version": "1.0.0-main"
           }
         },
-        "sha": "2672a2e42346022904173db114c11cf2a47debd3"
+        "sha": "335b631f3f949e31f3c4f072810972114bb24293"
       },
       "v1.2.0": {
         "libs": {
@@ -1228,14 +1228,18 @@
       "master": {
         "libs": {
           "BuildSysPro": {
+            "convertFromVersion": [
+              "3.7.0"
+            ],
             "path": "BuildSysPro",
             "uses": {
+              "Complex": "4.0.0",
               "Modelica": "4.0.0"
             },
-            "version": "3.7.0-master"
+            "version": "4.0.0-master"
           }
         },
-        "sha": "7d30fb7b35c996f1946023dfc303601542102978"
+        "sha": "06e66c0c8ef901b59b7b51c06492d20213278ef4"
       },
       "v2.0.0": {
         "libs": {
@@ -1388,6 +1392,22 @@
           }
         },
         "sha": "7e8198a827d69e7127828bb09b07262ebcb621c9"
+      },
+      "v4.0.0": {
+        "libs": {
+          "BuildSysPro": {
+            "convertFromVersion": [
+              "3.7.0"
+            ],
+            "path": "BuildSysPro",
+            "uses": {
+              "Complex": "4.0.0",
+              "Modelica": "4.0.0"
+            },
+            "version": "4.0.0"
+          }
+        },
+        "sha": "cb71191ec69aa20d1ca0eadc56295d2660e94a7d"
       }
     }
   },
@@ -1524,7 +1544,7 @@
             "version": "10.1.2-maint.10.0.x"
           }
         },
-        "sha": "c7c5e63377bd00554cecd81a4c6bc049e45a3279"
+        "sha": "8fe862909e6500fc6692a4e165275b7f9df47f4b"
       },
       "maint.11.x": {
         "libs": {
@@ -1556,7 +1576,7 @@
             "version": "11.1.3-maint.11.x"
           }
         },
-        "sha": "88b6f9c947da35e7e33b779e9595a2b8b546ab64"
+        "sha": "ef120f88ac0c1253da61cb667b26d8500f9207e8"
       },
       "maint.12.x": {
         "libs": {
@@ -1592,7 +1612,7 @@
             "version": "12.1.3-maint.12.x"
           }
         },
-        "sha": "3fe732051964b4112f9aa6db89eb0dde239e8091"
+        "sha": "8360b7fbc6b39cc9a93e78a4d736e6548ec0f9f9"
       },
       "maint.13.x": {
         "libs": {
@@ -1630,7 +1650,7 @@
             "version": "13.0.2-maint.13.x"
           }
         },
-        "sha": "4d2aeb088d9dff3c277d28bf7d377d5c18c05169"
+        "sha": "044c2ee6987473072d05be2910fdbce02bd6c5c5"
       },
       "maint.7.0.x": {
         "libs": {
@@ -1773,7 +1793,7 @@
             "version": "15.0.0-master"
           }
         },
-        "sha": "81ad0aa9abca767cdcee5b40d6554b9f3baf5609"
+        "sha": "a81f60acc3fbf98909a3437970e68d2475cb419c"
       },
       "v1.4_build1": {
         "libs": {
@@ -2859,7 +2879,7 @@
             "version": "2.0.0-main"
           }
         },
-        "sha": "261a965d73ef4b8777dcaa96100d05f37b339670"
+        "sha": "8742576960089b03c1d27e59232aac39d2f68207"
       },
       "v1.1.0": {
         "libs": {
@@ -3936,7 +3956,7 @@
             "version": "1.0.0-main"
           }
         },
-        "sha": "00343c1b16975dd8998b133f2b6086112fe37947"
+        "sha": "2b5f95c50684e68f9c356fe2ff9d4f04f96f7079"
       },
       "v1.0.0": {
         "libs": {
@@ -4139,16 +4159,13 @@
         "libs": {
           "DriveControl": {
             "path": "DriveControl",
-            "provides": [
-              "4.0.0"
-            ],
             "uses": {
               "Modelica": "4.1.0"
             },
             "version": "3.0.0-master"
           }
         },
-        "sha": "aea1111c1d8ca03c1b658b9365016432973a8161"
+        "sha": "f59b057bd46aa15bbbdbf59566e164a052d22374"
       },
       "v2.4.0": {
         "libs": {
@@ -4210,6 +4227,18 @@
           }
         },
         "sha": "aea1111c1d8ca03c1b658b9365016432973a8161"
+      },
+      "v3.1.0": {
+        "libs": {
+          "DriveControl": {
+            "path": "DriveControl",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "3.1.0"
+          }
+        },
+        "sha": "a406fd29d5763166abb02f904d997afa7c13583e"
       }
     }
   },
@@ -4819,7 +4848,7 @@
             "version": "2.1.0-dev"
           }
         },
-        "sha": "fc22ed8cd0a01158dfee38008d4db8137e07b0fe"
+        "sha": "1ae3a919a3e5bc78ea1e2f1b1d91999649b42222"
       },
       "v.1.9.1": {
         "libs": {
@@ -4924,7 +4953,7 @@
             "version": "1.0.0-main"
           }
         },
-        "sha": "4d6d49ad5bbff2ab642354a0ad8c7d78b60c0a51"
+        "sha": "695d1879a7c5160618938b2eedc79e6d2b40162a"
       },
       "v1.0.0": {
         "libs": {
@@ -6115,7 +6144,7 @@
             "version": "1.0.0-main"
           }
         },
-        "sha": "ae18dffd20c1de5976fc3fa04a27ba32d5a411a9"
+        "sha": "e657674a177763bc740ddcdcea45e7f0392f0955"
       },
       "v1.2.1": {
         "libs": {
@@ -6191,7 +6220,7 @@
             "version": "1.0.0-main"
           }
         },
-        "sha": "e026f999e9eced05506974c942aeaec976b351ec"
+        "sha": "7fcc40afa4586fef7bcc3dd917753bf8047fd735"
       },
       "v1.0.0": {
         "libs": {
@@ -6832,7 +6861,8 @@
           "IDEAS": {
             "convertFromVersion": [
               "0.2.0",
-              "2.2.1"
+              "2.2.1",
+              "4.0.0"
             ],
             "path": "IDEAS",
             "uses": {
@@ -6841,7 +6871,7 @@
             "version": "4.0.0-master"
           }
         },
-        "sha": "5e23005ef180e4938e94a3e52d52f2a072e71b45"
+        "sha": "4dda797445f381b0512929aa8b52524131437343"
       },
       "v1.0.0": {
         "libs": {
@@ -7519,7 +7549,7 @@
             "version": "2.0.0-main"
           }
         },
-        "sha": "a44e68b9b9be0bd32523bf40e74217a554a2f305"
+        "sha": "21364fcea56bcca2a85e1c93a25f8600e493b8c5"
       },
       "v2.3.0": {
         "libs": {
@@ -11404,7 +11434,7 @@
             "version": "1.0.0-main"
           }
         },
-        "sha": "b7542d05cd886d69547df6a30f14816e913024dd"
+        "sha": "2013e7062c0930e410551423276a0e26ba51a2fc"
       },
       "v1.0.1": {
         "libs": {

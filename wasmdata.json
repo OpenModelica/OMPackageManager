@@ -506,7 +506,7 @@
       },
       "2.0.0-main": {
         "recipe": "471b655901f2a5ac",
-        "source": "2dc8bffc0e1e5be14290bd74a00474ad9c617422"
+        "source": "23d91ab24d89331ecac72766abf6bdfb37a8347f"
       },
       "2.1.0-main": {
         "recipe": "471b655901f2a5ac",
@@ -542,7 +542,7 @@
     "BikeTrailer": {
       "1.0.0-main": {
         "recipe": "471b655901f2a5ac",
-        "source": "2672a2e42346022904173db114c11cf2a47debd3"
+        "source": "335b631f3f949e31f3c4f072810972114bb24293"
       },
       "1.2.0": {
         "recipe": "471b655901f2a5ac",
@@ -742,6 +742,26 @@
         ],
         "recipe": "471b655901f2a5ac",
         "source": "7d30fb7b35c996f1946023dfc303601542102978"
+      },
+      "4.0.0": {
+        "generation": 1,
+        "recipe": "471b655901f2a5ac",
+        "sha256": "808861cdde9ae29eabb43bce2cd94400cddee7686024f03626a9e2446b471665",
+        "source": "cb71191ec69aa20d1ca0eadc56295d2660e94a7d",
+        "systemLibraries": [
+          "libc"
+        ],
+        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/BuildSysPro-wasm32-wasip1-8fa30e09162ce14d.zip"
+      },
+      "4.0.0-master": {
+        "generation": 1,
+        "recipe": "471b655901f2a5ac",
+        "sha256": "808861cdde9ae29eabb43bce2cd94400cddee7686024f03626a9e2446b471665",
+        "source": "06e66c0c8ef901b59b7b51c06492d20213278ef4",
+        "systemLibraries": [
+          "libc"
+        ],
+        "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/BuildSysPro-wasm32-wasip1-8fa30e09162ce14d.zip"
       }
     },
     "BuildingControlLib": {
@@ -931,8 +951,8 @@
         ],
         "generation": 1,
         "recipe": "95e5faa2565ca1b8",
-        "sha256": "a17836ac88df58c45f7ababd20136c2695bb8d9fd7370062a2139f3404b3a23d",
-        "source": "c7c5e63377bd00554cecd81a4c6bc049e45a3279",
+        "sha256": "0f7d59c6257c7a271edcd55a3bc640340299470b7ffb94c938b642cf30de5e44",
+        "source": "8fe862909e6500fc6692a4e165275b7f9df47f4b",
         "systemLibraries": [
           "cpython",
           "libc"
@@ -1049,8 +1069,8 @@
         ],
         "generation": 1,
         "recipe": "95e5faa2565ca1b8",
-        "sha256": "e73711d8eeedcbc5c74cdbae66214e57418ff376f4857e7116a6b64a9aed1683",
-        "source": "88b6f9c947da35e7e33b779e9595a2b8b546ab64",
+        "sha256": "641d6efbe540ed75513ddcd724e56b643fb7e33e430d7ebab161ebe718ac1196",
+        "source": "ef120f88ac0c1253da61cb667b26d8500f9207e8",
         "systemLibraries": [
           "cpython",
           "libc"
@@ -1195,8 +1215,8 @@
         ],
         "generation": 1,
         "recipe": "95e5faa2565ca1b8",
-        "sha256": "bd6959fb0707966695439e8818ba2e7fd1bbf994b072853a7a3d4fd78d114e07",
-        "source": "3fe732051964b4112f9aa6db89eb0dde239e8091",
+        "sha256": "c8f3f0c63f956a9f143b68479f772c146c3d119abcf2ef45236c3dc560d5295c",
+        "source": "8360b7fbc6b39cc9a93e78a4d736e6548ec0f9f9",
         "systemLibraries": [
           "cpython",
           "libc"
@@ -1247,8 +1267,8 @@
         ],
         "generation": 1,
         "recipe": "95e5faa2565ca1b8",
-        "sha256": "c2eaad0f404eaa4fdd6376b610545fff675398b313135578531ea7ddb49b4445",
-        "source": "4d2aeb088d9dff3c277d28bf7d377d5c18c05169",
+        "sha256": "cd12e413d7bebe65868c66a43bf4c3265aa92624ba985a20491c9be1f9043c6b",
+        "source": "044c2ee6987473072d05be2910fdbce02bd6c5c5",
         "systemLibraries": [
           "libc"
         ],
@@ -1315,8 +1335,8 @@
         ],
         "generation": 1,
         "recipe": "95e5faa2565ca1b8",
-        "sha256": "c2eaad0f404eaa4fdd6376b610545fff675398b313135578531ea7ddb49b4445",
-        "source": "81ad0aa9abca767cdcee5b40d6554b9f3baf5609",
+        "sha256": "af6020468749f0e4b7aebefcbf7834c03887671b35755e49a83c6bb66e97f6cf",
+        "source": "a81f60acc3fbf98909a3437970e68d2475cb419c",
         "systemLibraries": [
           "libc"
         ],
@@ -2010,7 +2030,7 @@
       },
       "2.0.0-main": {
         "recipe": "471b655901f2a5ac",
-        "source": "261a965d73ef4b8777dcaa96100d05f37b339670"
+        "source": "8742576960089b03c1d27e59232aac39d2f68207"
       },
       "2.1.0": {
         "recipe": "471b655901f2a5ac",
@@ -2266,7 +2286,7 @@
       },
       "1.0.0-main": {
         "recipe": "471b655901f2a5ac",
-        "source": "00343c1b16975dd8998b133f2b6086112fe37947"
+        "source": "2b5f95c50684e68f9c356fe2ff9d4f04f96f7079"
       },
       "1.0.1": {
         "recipe": "471b655901f2a5ac",
@@ -2413,7 +2433,15 @@
       },
       "3.0.0-master": {
         "recipe": "471b655901f2a5ac",
-        "source": "aea1111c1d8ca03c1b658b9365016432973a8161"
+        "source": "f59b057bd46aa15bbbdbf59566e164a052d22374"
+      },
+      "3.1.0": {
+        "recipe": "471b655901f2a5ac",
+        "source": "a406fd29d5763166abb02f904d997afa7c13583e"
+      },
+      "3.1.0-master": {
+        "recipe": "471b655901f2a5ac",
+        "source": "80770a52fdb5598f10dc9de35238727adf772c5f"
       },
       "4.1.0": {
         "recipe": "471b655901f2a5ac",
@@ -2781,7 +2809,7 @@
       },
       "2.1.0-dev": {
         "recipe": "471b655901f2a5ac",
-        "source": "fc22ed8cd0a01158dfee38008d4db8137e07b0fe"
+        "source": "1ae3a919a3e5bc78ea1e2f1b1d91999649b42222"
       }
     },
     "ElectricBraking": {
@@ -2791,7 +2819,7 @@
       },
       "1.0.0-main": {
         "recipe": "471b655901f2a5ac",
-        "source": "4d6d49ad5bbff2ab642354a0ad8c7d78b60c0a51"
+        "source": "695d1879a7c5160618938b2eedc79e6d2b40162a"
       },
       "1.0.1": {
         "recipe": "471b655901f2a5ac",
@@ -3561,7 +3589,7 @@
     "FluxTubesExtension": {
       "1.0.0-main": {
         "recipe": "471b655901f2a5ac",
-        "source": "ae18dffd20c1de5976fc3fa04a27ba32d5a411a9"
+        "source": "e657674a177763bc740ddcdcea45e7f0392f0955"
       },
       "1.2.0-main": {
         "recipe": "471b655901f2a5ac",
@@ -3579,7 +3607,7 @@
       },
       "1.0.0-main": {
         "recipe": "471b655901f2a5ac",
-        "source": "e026f999e9eced05506974c942aeaec976b351ec"
+        "source": "7fcc40afa4586fef7bcc3dd917753bf8047fd735"
       },
       "1.1.0": {
         "recipe": "471b655901f2a5ac",
@@ -3957,8 +3985,8 @@
         ],
         "generation": 1,
         "recipe": "471b655901f2a5ac",
-        "sha256": "488d94b5e74347a185c769ab0563950c816f5b82a6f33af6470ecc1982941f7d",
-        "source": "5e23005ef180e4938e94a3e52d52f2a072e71b45",
+        "sha256": "d9314e48d92e2f79e28ec9d9a059ac88e86e9b7bb2a312a40f61a2c48ede5d75",
+        "source": "4dda797445f381b0512929aa8b52524131437343",
         "systemLibraries": [
           "libc"
         ],
@@ -4304,7 +4332,7 @@
     "MagLev": {
       "2.0.0-main": {
         "recipe": "471b655901f2a5ac",
-        "source": "a44e68b9b9be0bd32523bf40e74217a554a2f305"
+        "source": "21364fcea56bcca2a85e1c93a25f8600e493b8c5"
       },
       "2.3.0": {
         "recipe": "471b655901f2a5ac",
@@ -8688,7 +8716,7 @@
     "PLL": {
       "1.0.0-main": {
         "recipe": "471b655901f2a5ac",
-        "source": "b7542d05cd886d69547df6a30f14816e913024dd"
+        "source": "2013e7062c0930e410551423276a0e26ba51a2fc"
       },
       "1.0.1": {
         "recipe": "471b655901f2a5ac",
