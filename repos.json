@@ -1203,6 +1203,15 @@
       ["*", "experimental"]
     ]
   },
+  "OpAmps": {
+    "names": ["OpAmps"],
+    "github": "AHaumer/OpAmps",
+    "branches": {"main": "main"},
+    "support": [
+      ["prerelease", "noSupport"],
+      ["*", "fullSupport"]
+    ]
+  },
   "OpenBLDC": {
     "names": ["OpenBLDC"],
     "github": "joewa/open-bldc-modelica",
