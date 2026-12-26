@@ -375,6 +375,7 @@
     "names": ["DriveControl"],
     "github": "AHaumer/DriveControl",
     "branches": {"master": "master"},
+    "ignore-tags": ["v2.5.0", "v2.5.1"],
     "support": [
       ["prerelease", "noSupport"],
       ["*", "fullSupport"]
@@ -1202,6 +1203,15 @@
       ["*", "experimental"]
     ]
   },
+  "OpAmps": {
+    "names": ["OpAmps"],
+    "github": "AHaumer/OpAmps",
+    "branches": {"main": "main"},
+    "support": [
+      ["prerelease", "noSupport"],
+      ["*", "fullSupport"]
+    ]
+  },
   "OpenBLDC": {
     "names": ["OpenBLDC"],
     "github": "joewa/open-bldc-modelica",
@@ -1483,6 +1493,15 @@
       ["prerelease", "noSupport"],
       [">=0.6.2", "experimental"],
       ["*", "obsolete"]
+    ]
+  },
+  "PWM3Phase": {
+    "names": ["PWM3Phase"],
+    "github": "AHaumer/PWM3Phase",
+    "branches": {"main": "main"},
+    "support": [
+      ["prerelease", "noSupport"],
+      ["*", "fullSupport"]
     ]
   },
   "QCalc": {
