@@ -4347,6 +4347,18 @@
         },
         "sha": "20fcb69236915443eb7da8fa07701617a1e9c977"
       },
+      "BUILD_DYNASWING_5": {
+        "libs": {
+          "Dynawo": {
+            "path": "dynawo/sources/Models/Modelica/Dynawo",
+            "uses": {
+              "Modelica": "3.2.3"
+            },
+            "version": "2.0.0-BUILD_DYNASWING_5"
+          }
+        },
+        "sha": "a495f4b927d360b89622a2d5638389aad7f5aeaf"
+      },
       "master": {
         "libs": {
           "Dynawo": {
