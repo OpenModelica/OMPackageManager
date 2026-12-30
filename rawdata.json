@@ -15183,6 +15183,33 @@
           }
         },
         "sha": "444d8b448a4c653d849418952aad5f3e42dfdbdb"
+      },
+      "v1.4.0": {
+        "libs": {
+          "TRANSFORM": {
+            "convertFromVersion": [
+              "0.5.0",
+              "1.0.0",
+              "1.1.0-dev",
+              "1.1.0",
+              "1.2.0-dev",
+              "1.2.0",
+              "1.3.0-dev",
+              "1.3.0",
+              "1.4.0-dev"
+            ],
+            "path": "TRANSFORM",
+            "uses": {
+              "Complex": "4.1.0",
+              "ExternalMedia": "4.1.2",
+              "Modelica": "4.1.0",
+              "ModelicaServices": "4.1.0",
+              "SDF": "0.4.5"
+            },
+            "version": "1.4.0"
+          }
+        },
+        "sha": "69e0bb2a5999b4522d5d08810b0c5a14ee0b1847"
       }
     }
   },
