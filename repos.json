@@ -1103,10 +1103,8 @@
   },
   "ModPowerSystems": {
     "names": ["ModPowerSystems"],
-    "git": "https://git.rwth-aachen.de/acs/public/simulation/modpowersystems.git",
-    "zipfile": "https://git.rwth-aachen.de/acs/public/simulation/modpowersystems/-/archive/{0}/modpowersystems-{0}.zip",
+    "github": "modelica-3rdparty/ModPowerSystems",
     "branches": {"master": "master"},
-    "ignore-tags": ["msp_example"],
     "support": [
       ["prerelease", "noSupport"],
       ["*", "experimental"]
