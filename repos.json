@@ -1649,6 +1649,14 @@
       ["*", "experimental"]
     ]
   },
+  "StateCharts": {
+    "names": ["StateCharts"],
+    "git": "https://gitlab.com/bdelaup/modelica_statecharts.git",
+    "zipfile": "https://gitlab.com/bdelaup/modelica_statecharts/-/archive/{0}/modelica_statecharts-{0}.zip",
+    "support": [
+      ["*", "experimental"]
+    ]
+  },
   "SystemDynamics": {
     "names": ["SystemDynamics"],
     "github": "modelica-3rdparty/SystemDynamics",
