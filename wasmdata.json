@@ -2279,6 +2279,12 @@
         "source": "132b13858c15042241947ead657a481ee9641408"
       }
     },
+    "CryogenicHeatExchange": {
+      "1.0.0": {
+        "recipe": "471b655901f2a5ac",
+        "source": "30070799d279945cd396434e13146b7ee4dc518a7357e363f9904d4b6f18e946"
+      }
+    },
     "DCDC": {
       "1.0.0": {
         "recipe": "471b655901f2a5ac",

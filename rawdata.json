@@ -3944,6 +3944,23 @@
       }
     }
   },
+  "CryogenicHeatExchange": {
+    "refs": {
+      "v1.0.0": {
+        "libs": {
+          "CryogenicHeatExchange": {
+            "path": "CryogenicHeatExchange",
+            "uses": {
+              "Modelica": "4.0.0"
+            },
+            "version": "1.0.0"
+          }
+        },
+        "sha": "30070799d279945cd396434e13146b7ee4dc518a7357e363f9904d4b6f18e946",
+        "zip": "https://github.com/VladReshetov/CryogenicHeatExchange/releases/download/v1.0.0/CryogenicHeatExchange-1.0.0.zip"
+      }
+    }
+  },
   "DCDC": {
     "refs": {
       "main": {
