@@ -228,7 +228,7 @@
   },
   "BuildSysPro": {
     "names": ["BuildSysPro"],
-    "github": "EDF-TREE/BuildSysPro",
+    "github": "EDF-Lab/BuildSysPro",
     "ignore-tags": ["v2015.12a", "v2015.12b"],
     "branches": {"master": "master"},
     "semverTagOverridesAnnotation": true,
