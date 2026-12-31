@@ -8523,6 +8523,24 @@
         "source": "8d0a6963123665f7cec0da12ffd1b3f9d8e42a06"
       }
     },
+    "OpAmps": {
+      "1.0.0": {
+        "recipe": "471b655901f2a5ac",
+        "source": "1ff02503644ce7f3b2cb49a2006c3c86d527404b"
+      },
+      "2.0.0": {
+        "recipe": "471b655901f2a5ac",
+        "source": "ee0746c3baa0c68c7cdfb346875cab615dde8d74"
+      },
+      "3.0.0": {
+        "recipe": "471b655901f2a5ac",
+        "source": "a7befa4ef4c3d6e9cc4c9e7fccb0ef7cb33df0b9"
+      },
+      "3.0.0-main": {
+        "recipe": "471b655901f2a5ac",
+        "source": "f2e900e6372a2fb6aea92e0e278675976bce2b6f"
+      }
+    },
     "OpenBLDC": {
       "master": {
         "recipe": "471b655901f2a5ac",
@@ -8865,6 +8883,24 @@
       "0.6.3-master": {
         "recipe": "471b655901f2a5ac",
         "source": "e99fb5bcd583d17f0d8a9e2e2bcd51a1ed3fb060"
+      }
+    },
+    "PWM3Phase": {
+      "1.0.0": {
+        "recipe": "471b655901f2a5ac",
+        "source": "e1f2a58148cc6cc5675c519efc60cb580137584c"
+      },
+      "1.0.0-main": {
+        "recipe": "471b655901f2a5ac",
+        "source": "66dbd0839ef0553843173d6a7ac966733c2b73ec"
+      },
+      "1.1.0": {
+        "recipe": "471b655901f2a5ac",
+        "source": "99cccbe9309dd2c4c505505fbf4f787901e8f105"
+      },
+      "1.2.0": {
+        "recipe": "471b655901f2a5ac",
+        "source": "4204dffc8188296e0c45170de8fe1b5bd53974be"
       }
     },
     "Pharmacolibrary": {

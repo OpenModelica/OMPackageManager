@@ -4184,36 +4184,6 @@
         },
         "sha": "f59b057bd46aa15bbbdbf59566e164a052d22374"
       },
-      "v2.5.0": {
-        "libs": {
-          "DriveControl": {
-            "path": "DriveControl",
-            "provides": [
-              "4.0.0"
-            ],
-            "uses": {
-              "Modelica": "4.1.0"
-            },
-            "version": "2.5.0"
-          }
-        },
-        "sha": "9acb7f10f9a5c2d0f9e4acd76bdbd03354dbcea3"
-      },
-      "v2.5.1": {
-        "libs": {
-          "DriveControl": {
-            "path": "DriveControl",
-            "provides": [
-              "4.0.0"
-            ],
-            "uses": {
-              "Modelica": "4.1.0"
-            },
-            "version": "2.5.1"
-          }
-        },
-        "sha": "9036a014c0cc629869dfc67977f58752388e95dd"
-      },
       "v3.0.0": {
         "libs": {
           "DriveControl": {
@@ -10672,6 +10642,58 @@
       }
     }
   },
+  "OpAmps": {
+    "refs": {
+      "main": {
+        "libs": {
+          "OpAmps": {
+            "path": "OpAmps",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "3.0.0-main"
+          }
+        },
+        "sha": "f2e900e6372a2fb6aea92e0e278675976bce2b6f"
+      },
+      "v1.0.0": {
+        "libs": {
+          "OpAmps": {
+            "path": "OpAmps",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.0.0"
+          }
+        },
+        "sha": "1ff02503644ce7f3b2cb49a2006c3c86d527404b"
+      },
+      "v2.0.0": {
+        "libs": {
+          "OpAmps": {
+            "path": "OpAmps",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "2.0.0"
+          }
+        },
+        "sha": "ee0746c3baa0c68c7cdfb346875cab615dde8d74"
+      },
+      "v3.0.0": {
+        "libs": {
+          "OpAmps": {
+            "path": "OpAmps",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "3.0.0"
+          }
+        },
+        "sha": "a7befa4ef4c3d6e9cc4c9e7fccb0ef7cb33df0b9"
+      }
+    }
+  },
   "OpenBLDC": {
     "refs": {
       "master": {
@@ -11724,6 +11746,58 @@
           }
         },
         "sha": "21b556da2f842984d6f79e590b295b65e813b016"
+      }
+    }
+  },
+  "PWM3Phase": {
+    "refs": {
+      "main": {
+        "libs": {
+          "PWM3Phase": {
+            "path": "PWM3Phase",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.0.0-main"
+          }
+        },
+        "sha": "66dbd0839ef0553843173d6a7ac966733c2b73ec"
+      },
+      "v1.0.0": {
+        "libs": {
+          "PWM3Phase": {
+            "path": "PWM3Phase",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.0.0"
+          }
+        },
+        "sha": "e1f2a58148cc6cc5675c519efc60cb580137584c"
+      },
+      "v1.1.0": {
+        "libs": {
+          "PWM3Phase": {
+            "path": "PWM3Phase",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.1.0"
+          }
+        },
+        "sha": "99cccbe9309dd2c4c505505fbf4f787901e8f105"
+      },
+      "v1.2.0": {
+        "libs": {
+          "PWM3Phase": {
+            "path": "PWM3Phase",
+            "uses": {
+              "Modelica": "4.1.0"
+            },
+            "version": "1.2.0"
+          }
+        },
+        "sha": "4204dffc8188296e0c45170de8fe1b5bd53974be"
       }
     }
   },
