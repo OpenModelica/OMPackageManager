@@ -4335,6 +4335,30 @@
         },
         "sha": "63c35ee30463572b1295e74630be5b98129fc0b6"
       },
+      "BUILD_DYNASWING_4.1": {
+        "libs": {
+          "Dynawo": {
+            "path": "dynawo/sources/Models/Modelica/Dynawo",
+            "uses": {
+              "Modelica": "3.2.3"
+            },
+            "version": "2.0.0-BUILD_DYNASWING_4.1"
+          }
+        },
+        "sha": "20fcb69236915443eb7da8fa07701617a1e9c977"
+      },
+      "BUILD_DYNASWING_5": {
+        "libs": {
+          "Dynawo": {
+            "path": "dynawo/sources/Models/Modelica/Dynawo",
+            "uses": {
+              "Modelica": "3.2.3"
+            },
+            "version": "2.0.0-BUILD_DYNASWING_5"
+          }
+        },
+        "sha": "a495f4b927d360b89622a2d5638389aad7f5aeaf"
+      },
       "master": {
         "libs": {
           "Dynawo": {
@@ -10557,7 +10581,7 @@
             "version": "main"
           }
         },
-        "sha": "22f091cbd0ba9a39d35486ead09ec073ec2af42f"
+        "sha": "be9a4b882ee57c00d749bace0037315c26dad54b"
       },
       "v1.2.7": {
         "libs": {
@@ -11031,7 +11055,7 @@
             "version": "3.2.0-dev"
           }
         },
-        "sha": "d8b341e6291a3a316aa99d7f281079add25045f9"
+        "sha": "4de7cadf52316ab410520f584f4c486c9b11bbf8"
       },
       "v1.0.0": {
         "libs": {
@@ -15159,6 +15183,33 @@
           }
         },
         "sha": "444d8b448a4c653d849418952aad5f3e42dfdbdb"
+      },
+      "v1.4.0": {
+        "libs": {
+          "TRANSFORM": {
+            "convertFromVersion": [
+              "0.5.0",
+              "1.0.0",
+              "1.1.0-dev",
+              "1.1.0",
+              "1.2.0-dev",
+              "1.2.0",
+              "1.3.0-dev",
+              "1.3.0",
+              "1.4.0-dev"
+            ],
+            "path": "TRANSFORM",
+            "uses": {
+              "Complex": "4.1.0",
+              "ExternalMedia": "4.1.2",
+              "Modelica": "4.1.0",
+              "ModelicaServices": "4.1.0",
+              "SDF": "0.4.5"
+            },
+            "version": "1.4.0"
+          }
+        },
+        "sha": "69e0bb2a5999b4522d5d08810b0c5a14ee0b1847"
       }
     }
   },
