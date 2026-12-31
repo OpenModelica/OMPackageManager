@@ -1676,7 +1676,7 @@
   },
   "ThermalSeparation": {
     "names": ["ThermalSeparation"],
-    "github": "modelica-3rdparty/ThermalSeparation",
+    "github": "thom-marx/ThermalSeparation",
     "branches": {"master": "master"},
     "support": [
       ["prerelease", "noSupport"],
